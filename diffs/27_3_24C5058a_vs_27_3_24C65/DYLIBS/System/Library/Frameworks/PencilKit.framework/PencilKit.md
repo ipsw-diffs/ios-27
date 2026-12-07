@@ -1,0 +1,739 @@
+## PencilKit
+
+> `/System/Library/Frameworks/PencilKit.framework/PencilKit`
+
+```diff
+
+ 622.2.5.0.0
+-  __TEXT.__text: 0x35a108
+-  __TEXT.__objc_methlist: 0x26264
+-  __TEXT.__const: 0x9034
+-  __TEXT.__dlopen_cstrs: 0x563
++  __TEXT.__text: 0x364804
++  __TEXT.__objc_methlist: 0x26b3c
++  __TEXT.__const: 0x9084
++  __TEXT.__dlopen_cstrs: 0x625
+   __TEXT.__constg_swiftt: 0x1f50
+-  __TEXT.__swift5_typeref: 0x1f38
++  __TEXT.__swift5_typeref: 0x1f56
+   __TEXT.__swift5_builtin: 0x118
+   __TEXT.__swift5_reflstr: 0x16ad
+   __TEXT.__swift5_fieldmd: 0x1ad4
+   __TEXT.__swift5_assocty: 0x728
+   __TEXT.__swift5_proto: 0x3a0
+   __TEXT.__swift5_types: 0x1e0
+-  __TEXT.__swift5_capture: 0xae4
+-  __TEXT.__cstring: 0xfa39
+-  __TEXT.__oslogstring: 0xeeaa
+-  __TEXT.__swift_as_entry: 0xf4
+-  __TEXT.__swift_as_cont: 0x224
+-  __TEXT.__swift_as_ret: 0xb0
++  __TEXT.__swift5_capture: 0xaf4
++  __TEXT.__cstring: 0xfde5
++  __TEXT.__oslogstring: 0x1021a
++  __TEXT.__swift_as_entry: 0xf8
++  __TEXT.__swift_as_cont: 0x234
++  __TEXT.__swift_as_ret: 0xb4
+   __TEXT.__swift5_protos: 0xc
+   __TEXT.__swift5_mpenum: 0x8
+-  __TEXT.__gcc_except_tab: 0x257a0
++  __TEXT.__gcc_except_tab: 0x25988
+   __TEXT.__ustring: 0x23a
+-  __TEXT.__unwind_info: 0x108a8
+-  __TEXT.__eh_frame: 0x2b40
++  __TEXT.__unwind_info: 0x10b90
++  __TEXT.__eh_frame: 0x2c18
+   __TEXT.__objc_stubs: 0x0
+   __TEXT.__auth_stubs: 0x0
+   __TEXT.__objc_classname: 0x0
+   __TEXT.__objc_methname: 0x0
+   __TEXT.__objc_methtype: 0x0
+-  __DATA_CONST.__const: 0x7130
+-  __DATA_CONST.__objc_classlist: 0x1188
++  __DATA_CONST.__const: 0x71e8
++  __DATA_CONST.__objc_classlist: 0x11f8
+   __DATA_CONST.__objc_catlist: 0x80
+-  __DATA_CONST.__objc_protolist: 0x7e8
++  __DATA_CONST.__objc_protolist: 0x840
+   __DATA_CONST.__objc_imageinfo: 0x8
+   __DATA_CONST.__weak_got: 0x10
+-  __DATA_CONST.__objc_selrefs: 0x136e0
++  __DATA_CONST.__objc_selrefs: 0x13a80
+   __DATA_CONST.__objc_protorefs: 0x118
+-  __DATA_CONST.__objc_superrefs: 0xdb0
+-  __DATA_CONST.__objc_arraydata: 0x958
+-  __DATA_CONST.__got: 0x22d8
+-  __AUTH_CONST.__const: 0x8788
+-  __AUTH_CONST.__cfstring: 0xe800
+-  __AUTH_CONST.__objc_const: 0x49228
++  __DATA_CONST.__objc_superrefs: 0xdf8
++  __DATA_CONST.__objc_arraydata: 0x978
++  __DATA_CONST.__got: 0x24e8
++  __AUTH_CONST.__const: 0x8890
++  __AUTH_CONST.__cfstring: 0xebc0
++  __AUTH_CONST.__objc_const: 0x4a700
+   __AUTH_CONST.__weak_auth_got: 0x30
+-  __AUTH_CONST.__objc_intobj: 0x930
+-  __AUTH_CONST.__objc_arrayobj: 0x6d8
++  __AUTH_CONST.__objc_intobj: 0x978
++  __AUTH_CONST.__objc_arrayobj: 0x738
+   __AUTH_CONST.__objc_dictobj: 0x488
+   __AUTH_CONST.__objc_doubleobj: 0xb0
+-  __AUTH_CONST.__auth_got: 0x1e40
+-  __AUTH.__objc_data: 0xa688
++  __AUTH_CONST.__auth_got: 0x1eb8
++  __AUTH.__objc_data: 0xaae8
+   __AUTH.__data: 0xbf8
+-  __DATA.__objc_ivar: 0x2ce0
+-  __DATA.__data: 0x6db8
+-  __DATA.__bss: 0x7130
++  __DATA.__objc_ivar: 0x2d5c
++  __DATA.__data: 0x7218
++  __DATA.__bss: 0x7140
+   __DATA.__common: 0x160
+-  __DATA_DIRTY.__objc_ivar: 0x117c
++  __DATA_DIRTY.__objc_ivar: 0x11b4
+   __DATA_DIRTY.__objc_data: 0x1878
+   __DATA_DIRTY.__data: 0x78
+-  __DATA_DIRTY.__bss: 0x800
++  __DATA_DIRTY.__bss: 0x860
+   __DATA_DIRTY.__common: 0x20
+   - /System/Library/Frameworks/AVFAudio.framework/AVFAudio
+   - /System/Library/Frameworks/AVFoundation.framework/AVFoundation
+
+   - /System/Library/PrivateFrameworks/AudioToolboxCore.framework/AudioToolboxCore
+   - /System/Library/PrivateFrameworks/BackBoardServices.framework/BackBoardServices
+   - /System/Library/PrivateFrameworks/BannerKit.framework/BannerKit
++  - /System/Library/PrivateFrameworks/BaseBoard.framework/BaseBoard
+   - /System/Library/PrivateFrameworks/Calculate.framework/Calculate
+   - /System/Library/PrivateFrameworks/CoreAnalytics.framework/CoreAnalytics
+   - /System/Library/PrivateFrameworks/CoreHandwriting.framework/CoreHandwriting
+
+   - /System/Library/PrivateFrameworks/MaterialKit.framework/MaterialKit
+   - /System/Library/PrivateFrameworks/OnBoardingKit.framework/OnBoardingKit
+   - /System/Library/PrivateFrameworks/ProtocolBuffer.framework/ProtocolBuffer
++  - /System/Library/PrivateFrameworks/RunningBoardServices.framework/RunningBoardServices
+   - /System/Library/PrivateFrameworks/SoftLinking.framework/SoftLinking
+   - /System/Library/PrivateFrameworks/SpringBoardServices.framework/SpringBoardServices
+   - /System/Library/PrivateFrameworks/TextInput.framework/TextInput
+
+   - /usr/lib/libicucore.A.dylib
+   - /usr/lib/libobjc.A.dylib
+   - /usr/lib/libz.1.dylib
++  - /usr/lib/swift/libswiftAccelerate.dylib
+   - /usr/lib/swift/libswiftCore.dylib
+   - /usr/lib/swift/libswiftCoreAudio.dylib
+   - /usr/lib/swift/libswiftCoreFoundation.dylib
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  Functions: 18543
+-  Symbols:   33247
+-  CStrings:  3605
++  Functions: 18730
++  Symbols:   33707
++  CStrings:  3742
+ 
+Symbols:
++ +[PKPencilVisualIntelligenceAction actionWithEventType:invocationSource:fromWindowScene:]
++ +[PKPencilVisualIntelligenceAction sendActionWithEventType:fromWindowScene:]
++ +[PKPencilVisualIntelligenceAction sendActionWithEventType:invocationSource:fromWindowScene:]
++ +[PKPencilVisualIntelligenceInteraction existingPencilVisualIntelligenceInteractionForWindowScene:]
++ +[PKPencilVisualIntelligenceInteractionImplFactory makePencilVisualIntelligenceInteractionImplWithInteraction:]
++ +[PKPencilVisualIntelligenceInteractionSpringBoardController sharedController]
++ +[PKPencilVisualIntelligencePreferences _isPencilDoubleTapVisualIntelligenceHighlightPlatformSupported]
++ +[PKPencilVisualIntelligencePreferences disallowedAppBundleIdentifiers]
++ +[PKPencilVisualIntelligencePreferences globalPencilDoubleTapVisualIntelligenceHighlightEnabled]
++ +[PKPencilVisualIntelligencePreferences isPencilDoubleTapVisualIntelligenceHighlightSupported]
++ +[PKPencilVisualIntelligencePreferences isPencilVisualIntelligenceAllowedInCurrentApp]
++ +[PKPencilVisualIntelligencePreferences setGlobalPencilDoubleTapVisualIntelligenceHighlightEnabled:]
++ +[PKPencilVisualIntelligencePreferences sharedInstance]
++ +[PKSettingsDaemon globalPencilDoubleTapVisualIntelligenceHighlightEnabled]
++ +[PKSettingsDaemon setGlobalPencilDoubleTapVisualIntelligenceHighlightEnabled:]
++ -[PKDeviceLockStateObserver initWithHandler:]
++ -[PKDeviceLockStateObserver isDeviceLocked]
++ -[PKPencilVisualIntelligenceAction _expectsResponse]
++ -[PKPencilVisualIntelligenceAction bundleIdentifier]
++ -[PKPencilVisualIntelligenceAction eventType]
++ -[PKPencilVisualIntelligenceAction invocationSource]
++ -[PKPencilVisualIntelligenceAction keyDescriptionForSetting:]
++ -[PKPencilVisualIntelligenceAction systemDisplayIdentifier]
++ -[PKPencilVisualIntelligenceActionHandler handleAction:]
++ -[PKPencilVisualIntelligenceBannerView .cxx_destruct]
++ -[PKPencilVisualIntelligenceBannerView init]
++ -[PKPencilVisualIntelligenceBannerView intrinsicContentSize]
++ -[PKPencilVisualIntelligenceBannerViewController .cxx_destruct]
++ -[PKPencilVisualIntelligenceBannerViewController dealloc]
++ -[PKPencilVisualIntelligenceBannerViewController delegate]
++ -[PKPencilVisualIntelligenceBannerViewController dismiss]
++ -[PKPencilVisualIntelligenceBannerViewController init]
++ -[PKPencilVisualIntelligenceBannerViewController isClippingEnabled]
++ -[PKPencilVisualIntelligenceBannerViewController loadView]
++ -[PKPencilVisualIntelligenceBannerViewController preferredContentSize]
++ -[PKPencilVisualIntelligenceBannerViewController present]
++ -[PKPencilVisualIntelligenceBannerViewController presentableDidAppearAsBanner:]
++ -[PKPencilVisualIntelligenceBannerViewController presentableWillDisappearAsBanner:withReason:]
++ -[PKPencilVisualIntelligenceBannerViewController presentableWillNotAppearAsBanner:withReason:]
++ -[PKPencilVisualIntelligenceBannerViewController providesHostedContent]
++ -[PKPencilVisualIntelligenceBannerViewController requestIdentifier]
++ -[PKPencilVisualIntelligenceBannerViewController requesterIdentifier]
++ -[PKPencilVisualIntelligenceBannerViewController setDelegate:]
++ -[PKPencilVisualIntelligenceBannerViewController supportedInterfaceOrientations]
++ -[PKPencilVisualIntelligenceBannerViewController viewController]
++ -[PKPencilVisualIntelligenceHoverIndicatorToolTipView init]
++ -[PKPencilVisualIntelligenceHoverIndicatorToolTipView sizeThatFits:]
++ -[PKPencilVisualIntelligenceHoverIndicatorToolTipView sizeToFit]
++ -[PKPencilVisualIntelligenceHoverIndicatorViewController .cxx_destruct]
++ -[PKPencilVisualIntelligenceHoverIndicatorViewController _handleHoverGesture:]
++ -[PKPencilVisualIntelligenceHoverIndicatorViewController _handlePencilTouchDown:]
++ -[PKPencilVisualIntelligenceHoverIndicatorViewController _removeGestureRecognizers]
++ -[PKPencilVisualIntelligenceHoverIndicatorViewController _removeToolTipView]
++ -[PKPencilVisualIntelligenceHoverIndicatorViewController _setToolTipVisible:]
++ -[PKPencilVisualIntelligenceHoverIndicatorViewController _toolTipCenterForHoverLocation:]
++ -[PKPencilVisualIntelligenceHoverIndicatorViewController _updateToolTipView]
++ -[PKPencilVisualIntelligenceHoverIndicatorViewController dealloc]
++ -[PKPencilVisualIntelligenceHoverIndicatorViewController delegate]
++ -[PKPencilVisualIntelligenceHoverIndicatorViewController dismissToolTip]
++ -[PKPencilVisualIntelligenceHoverIndicatorViewController gestureRecognizer:shouldRecognizeSimultaneouslyWithGestureRecognizer:]
++ -[PKPencilVisualIntelligenceHoverIndicatorViewController loadView]
++ -[PKPencilVisualIntelligenceHoverIndicatorViewController presentToolTip]
++ -[PKPencilVisualIntelligenceHoverIndicatorViewController setDelegate:]
++ -[PKPencilVisualIntelligenceHoverIndicatorViewController viewDidAppear:]
++ -[PKPencilVisualIntelligenceHoverIndicatorViewController viewDidDisappear:]
++ -[PKPencilVisualIntelligenceInteraction .cxx_destruct]
++ -[PKPencilVisualIntelligenceInteraction _deviceLockStateDidChange]
++ -[PKPencilVisualIntelligenceInteraction _shouldEnableFallbackPencilInteraction]
++ -[PKPencilVisualIntelligenceInteraction _toolPickerWillShow:]
++ -[PKPencilVisualIntelligenceInteraction _updatePencilInteractionTap]
++ -[PKPencilVisualIntelligenceInteraction dealloc]
++ -[PKPencilVisualIntelligenceInteraction didMoveToView:]
++ -[PKPencilVisualIntelligenceInteraction enterPencilVisualIntelligenceHighlightWithInvocationSource:]
++ -[PKPencilVisualIntelligenceInteraction exitPencilVisualIntelligenceHighlight]
++ -[PKPencilVisualIntelligenceInteraction init]
++ -[PKPencilVisualIntelligenceInteraction pencilInteraction:didReceiveSqueeze:]
++ -[PKPencilVisualIntelligenceInteraction pencilInteraction:didReceiveTap:]
++ -[PKPencilVisualIntelligenceInteraction pencilVisualIntelligencePreferencesDidChange:]
++ -[PKPencilVisualIntelligenceInteraction reclaimSystemFocus]
++ -[PKPencilVisualIntelligenceInteraction view]
++ -[PKPencilVisualIntelligenceInteraction willMoveToView:]
++ -[PKPencilVisualIntelligenceInteractionClientAppImpl .cxx_destruct]
++ -[PKPencilVisualIntelligenceInteractionClientAppImpl _sendPencilVisualIntelligenceActionForEventType:invocationSource:]
++ -[PKPencilVisualIntelligenceInteractionClientAppImpl didMoveToView:]
++ -[PKPencilVisualIntelligenceInteractionClientAppImpl enterPencilVisualIntelligenceHighlightWithInvocationSource:]
++ -[PKPencilVisualIntelligenceInteractionClientAppImpl exitPencilVisualIntelligenceHighlight]
++ -[PKPencilVisualIntelligenceInteractionClientAppImpl pencilInteraction:didReceiveSqueeze:]
++ -[PKPencilVisualIntelligenceInteractionClientAppImpl pencilInteraction:didReceiveTap:]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController .cxx_destruct]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController _analyticsCacheHighlightOriginWithInvocationSource:bundleIdentifier:systemDisplayIdentifier:]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController _overlayAlertDidTearDownForHandle:]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController _sendAnalyticsSignal:]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController _updateTouchDeliveryObservation]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController dealloc]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController enterPencilVisualIntelligenceHighlightForAction:]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController exitPencilVisualIntelligenceHighlight]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController init]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController overlayDidBeginInterceptingTouches]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController overlayDidEndInterceptingTouches]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController overlayDidMakeSelection]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController registerInteraction:]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController remoteAlertHandle:didInvalidateWithError:]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController remoteAlertHandleDidDeactivate:]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController remotePencilInteractionDidReceiveSqueeze]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController remotePencilInteractionDidReceiveTap]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController remotePencilVisualIntelligenceDidReceiveEnterHighlightNotification]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController remotePencilVisualIntelligenceDidReceiveExitHighlightNotification]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController setPencilVisualIntelligenceHighlightEnabled:]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController togglePencilVisualIntelligenceHighlightForAction:]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController touchDeliveryDidObserveOccurrence:]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController unregisterInteraction:]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardImpl .cxx_destruct]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardImpl _dispatchPencilVisualIntelligenceEventType:invocationSource:]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardImpl _handleHoverGesture:]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardImpl dealloc]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardImpl didMoveToView:]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardImpl enterPencilVisualIntelligenceHighlightWithInvocationSource:]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardImpl exitPencilVisualIntelligenceHighlight]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardImpl initWithInteraction:]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardImpl pencilInteraction:didReceiveSqueeze:]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardImpl pencilInteraction:didReceiveTap:]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardImpl willMoveToView:]
++ -[PKPencilVisualIntelligencePassthroughView hitTest:withEvent:]
++ -[PKPencilVisualIntelligencePreferences .cxx_destruct]
++ -[PKPencilVisualIntelligencePreferences _handleEnhancedSiriAvailabilityDidChange]
++ -[PKPencilVisualIntelligencePreferences _handleRemotePencilVisualIntelligenceSettingsDidChange]
++ -[PKPencilVisualIntelligencePreferences _notifyPencilVisualIntelligencePreferencesDidChange]
++ -[PKPencilVisualIntelligencePreferences addObserver:]
++ -[PKPencilVisualIntelligencePreferences dealloc]
++ -[PKPencilVisualIntelligencePreferences init]
++ -[PKPencilVisualIntelligencePreferences removeObserver:]
++ -[PKPencilVisualIntelligenceRemoteNotificationObserver .cxx_destruct]
++ -[PKPencilVisualIntelligenceRemoteNotificationObserver _notifyHandlersForEnterHighlight:]
++ -[PKPencilVisualIntelligenceRemoteNotificationObserver addRemoteNotificationHandler:]
++ -[PKPencilVisualIntelligenceRemoteNotificationObserver dealloc]
++ -[PKPencilVisualIntelligenceRemoteNotificationObserver init]
++ -[PKPencilVisualIntelligenceRemoteNotificationObserver removeRemoteNotificationHandler:]
++ -[PKRemotePencilInteractionObserver addPencilInteractionHandler:]
++ -[PKRemotePencilInteractionObserver removePencilInteractionHandler:]
++ -[PKSqueezePaletteButtonFactory makeVisualIntelligenceButtonWithAction:]
++ -[PKSqueezePaletteViewMiniPaletteLayout wantsVisualIntelligenceButtonVisible]
++ -[PKSqueezePaletteViewUndoRedoLayout wantsVisualIntelligenceButtonVisible]
++ -[PKToolPicker pencilVisualIntelligencePreferencesDidChange:]
++ _$s10Foundation6LocaleV8LanguageV6system_AE4siritMR
++ _$s10Foundation6LocaleV8LanguageV6system_AE4siritMd
++ _$s16GenerativeModels0aB12AvailabilityV0C0O10restrictedyA2E14RestrictedInfoVcAEmFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O11unavailableyA2E15UnavailableInfoVcAEmFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO026selectedLanguageIneligibleE0yAI10Foundation6LocaleV0H0VcAImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO030selectedSiriLanguageIneligibleE0yAI10Foundation6LocaleV0I0VcAImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO040selectedLanguageDoesNotMatchSelectedSiriH0yA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO040selectedLanguageDoesNotMatchSelectedSirihE0yAI10Foundation6LocaleV0H0V_AOtcAImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO10sharedIPadyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO13policyLimitedyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO14unknownUseCaseyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO15useCaseDisabledyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO16deviceIsInsecureyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO16deviceNotCapableyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO16localeIneligibleyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO16regionIneligibleyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO16signInNotAllowedyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO17externalBootDriveyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO19parentalRestrictionyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO19workspaceNotAllowedyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO20profileMisconfiguredyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO21deviceClassIneligibleyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO21mdmAndParentalControlyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO24countryBillingIneligibleyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO25countryLocationIneligibleyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO26selectedLanguageIneligibleyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO30externalIntelligenceNotAllowedyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO30selectedSiriLanguageIneligibleyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO34useCaseDoesNotSupportCurrentRegionyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO35useCaseDoesNotAllowUserLocaleRegionyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO35useCaseDoesNotSupportSystemLanguageyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO38useCaseDoesNotSupportRequestedLanguageyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO39useCaseDoesNotAllowCurrentIPCountryCodeyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonOAISHAAWL
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonOMa
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonOSHAAMc
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV7reasonsShyAG0D6ReasonOGvg
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoVMa
++ _$s16GenerativeModels0aB12AvailabilityV0C0O2eeoiySbAE_AEtFZ
++ _$s16GenerativeModels0aB12AvailabilityV0C0O9availableyA2EmFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0OMa
++ _$s16GenerativeModels0aB12AvailabilityV0C0OMn
++ _$s16GenerativeModels0aB12AvailabilityV0C0OSgMR
++ _$s16GenerativeModels0aB12AvailabilityV0C0OSgMd
++ _$s16GenerativeModels0aB12AvailabilityV0C0OSgWOh
++ _$s16GenerativeModels0aB12AvailabilityV12enhancedSiriAC0C0OvgZ
++ _$s16GenerativeModels0aB12AvailabilityV19enhancedSiriChangesAC08EnhancedE14ChangeSequenceVvgZ
++ _$s16GenerativeModels0aB12AvailabilityV26EnhancedSiriChangeSequenceV17makeAsyncIteratorAE0J0VyF
++ _$s16GenerativeModels0aB12AvailabilityV26EnhancedSiriChangeSequenceV8IteratorVAGScIAAWL
++ _$s16GenerativeModels0aB12AvailabilityV26EnhancedSiriChangeSequenceV8IteratorVAGScIAAWlTm
++ _$s16GenerativeModels0aB12AvailabilityV26EnhancedSiriChangeSequenceV8IteratorVMa
++ _$s16GenerativeModels0aB12AvailabilityV26EnhancedSiriChangeSequenceV8IteratorVScIAAMc
++ _$s16GenerativeModels0aB12AvailabilityV26EnhancedSiriChangeSequenceVMa
++ _$s9PencilKit6logger33_1B03D49F872D9BBBC7D92B44B9228791LL2os6LoggerVvp
++ _$s9PencilKit6logger33_1B03D49F872D9BBBC7D92B44B9228791LL_WZ
++ _$s9PencilKit6logger33_1B03D49F872D9BBBC7D92B44B9228791LL_Wz
++ _$sScI4next7ElementQzSgyYaKFTj
++ _$sScI4next7ElementQzSgyYaKFTjTu
++ _$sSh11descriptionSSvg
++ _$sSo37PKPencilVisualIntelligencePreferencesC9PencilKitE23isEnhancedSiriAvailableSbvgZTo
++ _$sSo37PKPencilVisualIntelligencePreferencesC9PencilKitE23isEnhancedSiriSupportedSbvgZTf4d_n
++ _$sSo37PKPencilVisualIntelligencePreferencesC9PencilKitE23isEnhancedSiriSupportedSbvgZTo
++ _$sSo37PKPencilVisualIntelligencePreferencesC9PencilKitE29_setUpEnhancedSiriObservationyyFZTo
++ _$sSo37PKPencilVisualIntelligencePreferencesC9PencilKitE29_setUpEnhancedSiriObservationyyFZyyYacfU_
++ _$sSo37PKPencilVisualIntelligencePreferencesC9PencilKitE29_setUpEnhancedSiriObservationyyFZyyYacfU_TA
++ _$sSo37PKPencilVisualIntelligencePreferencesC9PencilKitE29_setUpEnhancedSiriObservationyyFZyyYacfU_TATQ0_
++ _$sSo37PKPencilVisualIntelligencePreferencesC9PencilKitE29_setUpEnhancedSiriObservationyyFZyyYacfU_TATu
++ _$sSo37PKPencilVisualIntelligencePreferencesC9PencilKitE29_setUpEnhancedSiriObservationyyFZyyYacfU_TQ1_
++ _$sSo37PKPencilVisualIntelligencePreferencesC9PencilKitE29_setUpEnhancedSiriObservationyyFZyyYacfU_TY0_
++ _$sSo37PKPencilVisualIntelligencePreferencesC9PencilKitE29_setUpEnhancedSiriObservationyyFZyyYacfU_TY2_
++ _$sSo37PKPencilVisualIntelligencePreferencesC9PencilKitE29_setUpEnhancedSiriObservationyyFZyyYacfU_TY3_
++ _$sSo37PKPencilVisualIntelligencePreferencesC9PencilKitE29_setUpEnhancedSiriObservationyyFZyyYacfU_TY4_
++ _$sSo37PKPencilVisualIntelligencePreferencesC9PencilKitE29_setUpEnhancedSiriObservationyyFZyyYacfU_Tu
++ _BNBannerRevocationReasonDragDismissal
++ _FBSSceneVisibilityEndowmentNamespace
++ _OBJC_CLASS_$_BKSTouchDeliveryObservationService
++ _OBJC_CLASS_$_BNBannerSource
++ _OBJC_CLASS_$_BSAction
++ _OBJC_CLASS_$_BSMutableSettings
++ _OBJC_CLASS_$_PKPencilVisualIntelligenceAction
++ _OBJC_CLASS_$_PKPencilVisualIntelligenceActionHandler
++ _OBJC_CLASS_$_PKPencilVisualIntelligenceBannerView
++ _OBJC_CLASS_$_PKPencilVisualIntelligenceBannerViewController
++ _OBJC_CLASS_$_PKPencilVisualIntelligenceHoverIndicatorToolTipView
++ _OBJC_CLASS_$_PKPencilVisualIntelligenceHoverIndicatorViewController
++ _OBJC_CLASS_$_PKPencilVisualIntelligenceInteraction
++ _OBJC_CLASS_$_PKPencilVisualIntelligenceInteractionClientAppImpl
++ _OBJC_CLASS_$_PKPencilVisualIntelligenceInteractionImplFactory
++ _OBJC_CLASS_$_PKPencilVisualIntelligenceInteractionSpringBoardController
++ _OBJC_CLASS_$_PKPencilVisualIntelligenceInteractionSpringBoardImpl
++ _OBJC_CLASS_$_PKPencilVisualIntelligencePassthroughView
++ _OBJC_CLASS_$_PKPencilVisualIntelligencePreferences
++ _OBJC_CLASS_$_PKPencilVisualIntelligenceRemoteNotificationObserver
++ _OBJC_CLASS_$_RBSProcessHandle
++ _OBJC_CLASS_$_RBSProcessIdentifier
++ _OBJC_CLASS_$_RBSProcessIdentity
++ _OBJC_CLASS_$_RBSProcessPredicate
++ _OBJC_CLASS_$_RBSProcessState
++ _OBJC_CLASS_$_RBSProcessStateDescriptor
++ _OBJC_CLASS_$_SBSRemoteAlertActivationContext
++ _OBJC_CLASS_$_SBSRemoteAlertConfigurationContext
++ _OBJC_CLASS_$_SBSRemoteAlertDefinition
++ _OBJC_CLASS_$_SBSRemoteAlertHandle
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceBannerView._contentStackView
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteraction._deviceLockStateObserver
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteraction._fallbackPencilInteraction
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteraction._impl
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteraction._view
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteractionClientAppImpl._view
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteractionSpringBoardController._deviceLockStateObserver
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteractionSpringBoardController._highlightBundleIdentifier
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteractionSpringBoardController._highlightInvocationSource
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteractionSpringBoardController._highlightSystemDisplayIdentifier
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteractionSpringBoardController._observingTouchDelivery
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteractionSpringBoardController._overlayAlertHandle
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteractionSpringBoardController._overlayInterceptsTouches
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteractionSpringBoardController._pencilHoverInRange
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteractionSpringBoardController._pencilVisualIntelligenceHighlightEnabled
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteractionSpringBoardController._pidBundleIdCache
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteractionSpringBoardController._remotePencilInteractionObserver
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteractionSpringBoardController._remotePencilNotificationObserver
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteractionSpringBoardController._weakInteractions
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteractionSpringBoardImpl._controller
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteractionSpringBoardImpl._interaction
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteractionSpringBoardImpl._isPencilHoverInRange
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteractionSpringBoardImpl._pencilHoverGestureRecognizer
++ _OBJC_IVAR_$_PKPencilVisualIntelligencePreferences._observers
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceRemoteNotificationObserver._weakHandlers
++ _OBJC_IVAR_$_PKSqueezePaletteViewUndoRedoLayout._viButtonAngle
++ _OBJC_IVAR_$_PKSqueezePaletteViewUndoRedoLayout._viButtonCenterXConstraint
++ _OBJC_IVAR_$_PKSqueezePaletteViewUndoRedoLayout._viButtonCenterYConstraint
++ _OBJC_IVAR_$_PKSqueezePaletteViewUndoRedoLayout._viButtonHeightConstraint
++ _OBJC_IVAR_$_PKSqueezePaletteViewUndoRedoLayout._viButtonWidthConstraint
++ _OBJC_IVAR_$_PKSqueezePaletteViewUndoRedoLayout._visualIntelligenceButton
++ _OBJC_METACLASS_$_BSAction
++ _OBJC_METACLASS_$_PKPencilVisualIntelligenceAction
++ _OBJC_METACLASS_$_PKPencilVisualIntelligenceActionHandler
++ _OBJC_METACLASS_$_PKPencilVisualIntelligenceBannerView
++ _OBJC_METACLASS_$_PKPencilVisualIntelligenceBannerViewController
++ _OBJC_METACLASS_$_PKPencilVisualIntelligenceHoverIndicatorToolTipView
++ _OBJC_METACLASS_$_PKPencilVisualIntelligenceHoverIndicatorViewController
++ _OBJC_METACLASS_$_PKPencilVisualIntelligenceInteraction
++ _OBJC_METACLASS_$_PKPencilVisualIntelligenceInteractionClientAppImpl
++ _OBJC_METACLASS_$_PKPencilVisualIntelligenceInteractionImplFactory
++ _OBJC_METACLASS_$_PKPencilVisualIntelligenceInteractionSpringBoardController
++ _OBJC_METACLASS_$_PKPencilVisualIntelligenceInteractionSpringBoardImpl
++ _OBJC_METACLASS_$_PKPencilVisualIntelligencePassthroughView
++ _OBJC_METACLASS_$_PKPencilVisualIntelligencePreferences
++ _OBJC_METACLASS_$_PKPencilVisualIntelligenceRemoteNotificationObserver
++ _PKPencilDoubleTapForVIEnabled
++ _PKPencilSqueezeForVIEnabled
++ _PKPencilVisualIntelligenceHoverIndicatorViewLength
++ _PKPencilVisualIntelligenceHoverToolTipBottomMargin
++ _PKPencilVisualIntelligenceOverlayConfigurationIdentifier
++ _PKPencilVisualIntelligenceOverlayInitialChromeBanner
++ _PKPencilVisualIntelligenceOverlayInitialChromeKey
++ _PKPencilVisualIntelligenceOverlayInitialChromeTooltip
++ _PKRemoteEnterPencilVisualIntelligenceHighlightNotification
++ _PKRemoteExitPencilVisualIntelligenceHighlightNotification
++ _PKSqueezePaletteVisualIntelligenceButtonCanShow
++ _PKSqueezePaletteVisualIntelligenceViewMargin
++ __OBJC_$_CLASS_METHODS_PKPencilVisualIntelligenceAction
++ __OBJC_$_CLASS_METHODS_PKPencilVisualIntelligenceInteraction
++ __OBJC_$_CLASS_METHODS_PKPencilVisualIntelligencePreferences(PencilKit)
++ __OBJC_$_INSTANCE_METHODS_PKPencilVisualIntelligenceAction
++ __OBJC_$_INSTANCE_METHODS_PKPencilVisualIntelligenceActionHandler
++ __OBJC_$_INSTANCE_METHODS_PKPencilVisualIntelligenceBannerView
++ __OBJC_$_INSTANCE_METHODS_PKPencilVisualIntelligenceBannerViewController
++ __OBJC_$_INSTANCE_METHODS_PKPencilVisualIntelligenceHoverIndicatorToolTipView
++ __OBJC_$_INSTANCE_METHODS_PKPencilVisualIntelligenceHoverIndicatorViewController
++ __OBJC_$_INSTANCE_METHODS_PKPencilVisualIntelligenceInteraction
++ __OBJC_$_INSTANCE_METHODS_PKPencilVisualIntelligenceInteractionClientAppImpl
++ __OBJC_$_INSTANCE_METHODS_PKPencilVisualIntelligenceInteractionSpringBoardController
++ __OBJC_$_INSTANCE_METHODS_PKPencilVisualIntelligenceInteractionSpringBoardImpl
++ __OBJC_$_INSTANCE_METHODS_PKPencilVisualIntelligencePassthroughView
++ __OBJC_$_INSTANCE_METHODS_PKPencilVisualIntelligencePreferences
++ __OBJC_$_INSTANCE_METHODS_PKPencilVisualIntelligenceRemoteNotificationObserver
++ __OBJC_$_INSTANCE_VARIABLES_PKPencilVisualIntelligenceBannerView
++ __OBJC_$_INSTANCE_VARIABLES_PKPencilVisualIntelligenceBannerViewController
++ __OBJC_$_INSTANCE_VARIABLES_PKPencilVisualIntelligenceHoverIndicatorViewController
++ __OBJC_$_INSTANCE_VARIABLES_PKPencilVisualIntelligenceInteraction
++ __OBJC_$_INSTANCE_VARIABLES_PKPencilVisualIntelligenceInteractionClientAppImpl
++ __OBJC_$_INSTANCE_VARIABLES_PKPencilVisualIntelligenceInteractionSpringBoardController
++ __OBJC_$_INSTANCE_VARIABLES_PKPencilVisualIntelligenceInteractionSpringBoardImpl
++ __OBJC_$_INSTANCE_VARIABLES_PKPencilVisualIntelligencePreferences
++ __OBJC_$_INSTANCE_VARIABLES_PKPencilVisualIntelligenceRemoteNotificationObserver
++ __OBJC_$_PROP_LIST_BNHostedContentProviding
++ __OBJC_$_PROP_LIST_BNPresentable
++ __OBJC_$_PROP_LIST_BNPresentableIdentifying
++ __OBJC_$_PROP_LIST_PKPencilVisualIntelligenceAction
++ __OBJC_$_PROP_LIST_PKPencilVisualIntelligenceBannerViewController
++ __OBJC_$_PROP_LIST_PKPencilVisualIntelligenceHoverIndicatorViewController
++ __OBJC_$_PROP_LIST_PKPencilVisualIntelligenceInteraction
++ __OBJC_$_PROP_LIST_PKPencilVisualIntelligenceInteractionClientAppImpl
++ __OBJC_$_PROP_LIST_PKPencilVisualIntelligenceInteractionSpringBoardController
++ __OBJC_$_PROP_LIST_PKPencilVisualIntelligenceInteractionSpringBoardImpl
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_BNHostedContentProviding
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_BNPresentableIdentifying
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_BKSTouchDeliveryObserving
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_BNBannerSourceDelegate
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_BNHostedContentProviding
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_BNPresentable
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_BNPresentableObserving
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_PKPencilVisualIntelligenceInteractionImpl
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_PKPencilVisualIntelligencePreferencesObserving
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_PKPencilVisualIntelligenceRemoteNotificationHandling
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_PKRemotePencilInteractionHandling
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_SBSRemoteAlertHandleObserver
++ __OBJC_$_PROTOCOL_METHOD_TYPES_BKSTouchDeliveryObserving
++ __OBJC_$_PROTOCOL_METHOD_TYPES_BNBannerSourceDelegate
++ __OBJC_$_PROTOCOL_METHOD_TYPES_BNHostedContentProviding
++ __OBJC_$_PROTOCOL_METHOD_TYPES_BNPresentable
++ __OBJC_$_PROTOCOL_METHOD_TYPES_BNPresentableIdentifying
++ __OBJC_$_PROTOCOL_METHOD_TYPES_BNPresentableObserving
++ __OBJC_$_PROTOCOL_METHOD_TYPES_PKPencilVisualIntelligenceInteractionImpl
++ __OBJC_$_PROTOCOL_METHOD_TYPES_PKPencilVisualIntelligencePreferencesObserving
++ __OBJC_$_PROTOCOL_METHOD_TYPES_PKPencilVisualIntelligenceRemoteNotificationHandling
++ __OBJC_$_PROTOCOL_METHOD_TYPES_PKRemotePencilInteractionHandling
++ __OBJC_$_PROTOCOL_METHOD_TYPES_SBSRemoteAlertHandleObserver
++ __OBJC_$_PROTOCOL_REFS_BKSTouchDeliveryObserving
++ __OBJC_$_PROTOCOL_REFS_BNBannerSourceDelegate
++ __OBJC_$_PROTOCOL_REFS_BNHostedContentProviding
++ __OBJC_$_PROTOCOL_REFS_BNPresentable
++ __OBJC_$_PROTOCOL_REFS_BNPresentableIdentifying
++ __OBJC_$_PROTOCOL_REFS_BNPresentableObserving
++ __OBJC_$_PROTOCOL_REFS_PKPencilVisualIntelligenceInteractionImpl
++ __OBJC_$_PROTOCOL_REFS_PKPencilVisualIntelligencePreferencesObserving
++ __OBJC_$_PROTOCOL_REFS_PKPencilVisualIntelligenceRemoteNotificationHandling
++ __OBJC_$_PROTOCOL_REFS_PKRemotePencilInteractionHandling
++ __OBJC_$_PROTOCOL_REFS_SBSRemoteAlertHandleObserver
++ __OBJC_CLASS_PROTOCOLS_$_PKPencilVisualIntelligenceBannerViewController
++ __OBJC_CLASS_PROTOCOLS_$_PKPencilVisualIntelligenceHoverIndicatorViewController
++ __OBJC_CLASS_PROTOCOLS_$_PKPencilVisualIntelligenceInteraction
++ __OBJC_CLASS_PROTOCOLS_$_PKPencilVisualIntelligenceInteractionClientAppImpl
++ __OBJC_CLASS_PROTOCOLS_$_PKPencilVisualIntelligenceInteractionSpringBoardController
++ __OBJC_CLASS_PROTOCOLS_$_PKPencilVisualIntelligenceInteractionSpringBoardImpl
++ __OBJC_CLASS_RO_$_PKPencilVisualIntelligenceAction
++ __OBJC_CLASS_RO_$_PKPencilVisualIntelligenceActionHandler
++ __OBJC_CLASS_RO_$_PKPencilVisualIntelligenceBannerView
++ __OBJC_CLASS_RO_$_PKPencilVisualIntelligenceBannerViewController
++ __OBJC_CLASS_RO_$_PKPencilVisualIntelligenceHoverIndicatorToolTipView
++ __OBJC_CLASS_RO_$_PKPencilVisualIntelligenceHoverIndicatorViewController
++ __OBJC_CLASS_RO_$_PKPencilVisualIntelligenceInteraction
++ __OBJC_CLASS_RO_$_PKPencilVisualIntelligenceInteractionClientAppImpl
++ __OBJC_CLASS_RO_$_PKPencilVisualIntelligenceInteractionImplFactory
++ __OBJC_CLASS_RO_$_PKPencilVisualIntelligenceInteractionSpringBoardController
++ __OBJC_CLASS_RO_$_PKPencilVisualIntelligenceInteractionSpringBoardImpl
++ __OBJC_CLASS_RO_$_PKPencilVisualIntelligencePassthroughView
++ __OBJC_CLASS_RO_$_PKPencilVisualIntelligencePreferences
++ __OBJC_CLASS_RO_$_PKPencilVisualIntelligenceRemoteNotificationObserver
++ __OBJC_LABEL_PROTOCOL_$_BKSTouchDeliveryObserving
++ __OBJC_LABEL_PROTOCOL_$_BNBannerSourceDelegate
++ __OBJC_LABEL_PROTOCOL_$_BNHostedContentProviding
++ __OBJC_LABEL_PROTOCOL_$_BNPresentable
++ __OBJC_LABEL_PROTOCOL_$_BNPresentableIdentifying
++ __OBJC_LABEL_PROTOCOL_$_BNPresentableObserving
++ __OBJC_LABEL_PROTOCOL_$_PKPencilVisualIntelligenceInteractionImpl
++ __OBJC_LABEL_PROTOCOL_$_PKPencilVisualIntelligencePreferencesObserving
++ __OBJC_LABEL_PROTOCOL_$_PKPencilVisualIntelligenceRemoteNotificationHandling
++ __OBJC_LABEL_PROTOCOL_$_PKRemotePencilInteractionHandling
++ __OBJC_LABEL_PROTOCOL_$_SBSRemoteAlertHandleObserver
++ __OBJC_METACLASS_RO_$_PKPencilVisualIntelligenceAction
++ __OBJC_METACLASS_RO_$_PKPencilVisualIntelligenceActionHandler
++ __OBJC_METACLASS_RO_$_PKPencilVisualIntelligenceBannerView
++ __OBJC_METACLASS_RO_$_PKPencilVisualIntelligenceBannerViewController
++ __OBJC_METACLASS_RO_$_PKPencilVisualIntelligenceHoverIndicatorToolTipView
++ __OBJC_METACLASS_RO_$_PKPencilVisualIntelligenceHoverIndicatorViewController
++ __OBJC_METACLASS_RO_$_PKPencilVisualIntelligenceInteraction
++ __OBJC_METACLASS_RO_$_PKPencilVisualIntelligenceInteractionClientAppImpl
++ __OBJC_METACLASS_RO_$_PKPencilVisualIntelligenceInteractionImplFactory
++ __OBJC_METACLASS_RO_$_PKPencilVisualIntelligenceInteractionSpringBoardController
++ __OBJC_METACLASS_RO_$_PKPencilVisualIntelligenceInteractionSpringBoardImpl
++ __OBJC_METACLASS_RO_$_PKPencilVisualIntelligencePassthroughView
++ __OBJC_METACLASS_RO_$_PKPencilVisualIntelligencePreferences
++ __OBJC_METACLASS_RO_$_PKPencilVisualIntelligenceRemoteNotificationObserver
++ __OBJC_PROTOCOL_$_BKSTouchDeliveryObserving
++ __OBJC_PROTOCOL_$_BNBannerSourceDelegate
++ __OBJC_PROTOCOL_$_BNHostedContentProviding
++ __OBJC_PROTOCOL_$_BNPresentable
++ __OBJC_PROTOCOL_$_BNPresentableIdentifying
++ __OBJC_PROTOCOL_$_BNPresentableObserving
++ __OBJC_PROTOCOL_$_PKPencilVisualIntelligenceInteractionImpl
++ __OBJC_PROTOCOL_$_PKPencilVisualIntelligencePreferencesObserving
++ __OBJC_PROTOCOL_$_PKPencilVisualIntelligenceRemoteNotificationHandling
++ __OBJC_PROTOCOL_$_PKRemotePencilInteractionHandling
++ __OBJC_PROTOCOL_$_SBSRemoteAlertHandleObserver
++ __PKHandleRemotePencilVisualIntelligenceHighlightNotification
++ __PKHandleRemotePencilVisualIntelligenceSettingsDidChange
++ ___45-[PKDeviceLockStateObserver initWithHandler:]_block_invoke
++ ___45-[PKPencilVisualIntelligenceInteraction init]_block_invoke
++ ___55+[PKPencilVisualIntelligencePreferences sharedInstance]_block_invoke
++ ___55-[PKPencilVisualIntelligenceInteraction didMoveToView:]_block_invoke
++ ___59-[PKPencilVisualIntelligenceInteraction reclaimSystemFocus]_block_invoke
++ ___66-[PKPencilVisualIntelligenceInteractionSpringBoardController init]_block_invoke
++ ___71+[PKPencilVisualIntelligencePreferences disallowedAppBundleIdentifiers]_block_invoke
++ ___76-[PKPencilVisualIntelligenceHoverIndicatorViewController _updateToolTipView]_block_invoke
++ ___77-[PKPencilVisualIntelligenceHoverIndicatorViewController _setToolTipVisible:]_block_invoke
++ ___77-[PKPencilVisualIntelligenceHoverIndicatorViewController _setToolTipVisible:]_block_invoke_2
++ ___78+[PKPencilVisualIntelligenceInteractionSpringBoardController sharedController]_block_invoke
++ ___79+[PKSettingsDaemon setGlobalPencilDoubleTapVisualIntelligenceHighlightEnabled:]_block_invoke
++ ___89-[PKPencilVisualIntelligenceRemoteNotificationObserver _notifyHandlersForEnterHighlight:]_block_invoke
++ ___96-[PKPencilVisualIntelligenceInteractionSpringBoardController _overlayAlertDidTearDownForHandle:]_block_invoke
++ ___96-[PKPencilVisualIntelligenceInteractionSpringBoardController touchDeliveryDidObserveOccurrence:]_block_invoke
++ ____PKHandleRemotePencilVisualIntelligenceSettingsDidChange_block_invoke
++ ____PKPencilVIAllowedTouchBundleIds_block_invoke
++ ___block_descriptor_40_e8_32bs_e8_v12?0i8ls32l8
++ ___getIASignalAnalyticsClass_block_invoke
++ ___getkSBUIPresentableShouldBypassScreenSharingUserInfoKeySymbolLoc_block_invoke
++ __swift_FORCE_LOAD_$_swiftAccelerate
++ __swift_FORCE_LOAD_$_swiftAccelerate_$_PencilKit
++ _kPKRemotePencilVisualIntelligenceSettingsDidChangeNotificationName
++ _kSBSLockStateNotifyKey
++ _notify_get_state
++ _notify_register_dispatch
++ _swift_willThrowTypedImpl
++ _symbolic _____6system_AA4sirit 10Foundation6LocaleV8LanguageV
++ _symbolic _____Sg 16GenerativeModels0aB12AvailabilityV0C0O
+CStrings:
++ "EnterHighlightDoubleTap"
++ "EnterHighlightSqueezePalette"
++ "EnterHighlightUnspecified"
++ "ExitHighlight"
++ "Highlight"
++ "Highlight to Ask Siri"
++ "IASignalAnalytics"
++ "IntelligenceFlow"
++ "LassoSelection"
++ "PENCIL_VI_BANNER_TITLE"
++ "PENCIL_VI_TOOLTIP_TITLE"
++ "PKPencilDoubleTapVisualIntelligenceHighlightEnabledKey"
++ "PKPencilVisualIntelligenceBannerViewController dealloc"
++ "PKPencilVisualIntelligenceBannerViewController init"
++ "PKRemoteEnterPencilVisualIntelligenceHighlightNotification"
++ "PKRemoteExitPencilVisualIntelligenceHighlightNotification"
++ "PKRemotePencilVisualIntelligenceSettingsDidChange"
++ "PencilDoubleTapForVI"
++ "PencilSqueezeForVI"
++ "PencilVI"
++ "PencilVisualIntelligence"
++ "PencilVisualIntelligenceOverlay"
++ "Unable to init %@ -- unsupported"
++ "VI button tapped"
++ "Visual-Intelligence-Button"
++ "_updatePencilInteractionTap called before interaction setup!"
++ "activate pencil vi overlay remote alert: %{private}@"
++ "add handler: %p"
++ "add pencil vi settings observer: %{private}@"
++ "banner"
++ "banner presentation failed, error: %@"
++ "bundleIdentifier"
++ "clean up interaction: %p, view: %p, id: %{private}@"
++ "com.apple.PencilKit.PencilVisualIntelligenceEffectsViewService"
++ "com.apple.camera"
++ "com.apple.campo"
++ "com.apple.pencil.pairing.app"
++ "device did lock -- exit pencil vi highlight"
++ "disallowed app is visible: %{private}@"
++ "dismiss pencil vi banner"
++ "dismiss squeeze palette for pencil tap vi highlight"
++ "enter"
++ "error dismissing banner: %@"
++ "eventType"
++ "exit"
++ "exit pencil vi highlight -- tool picker (Markup) presented"
++ "failed to get bundle identifier for pid %d"
++ "failed to get process handle for pid %d, error: %@"
++ "failed to get process states for disallowed apps, error: %@"
++ "force first responder to resign for pencil VI highlight"
++ "handle device lock state change -- reevaluate pencil vi interaction"
++ "handle enhanced Siri availability change: pencilVisualIntelligenceEnabled: %{BOOL}d"
++ "handle enter pencil vi highlight"
++ "handle exit pencil vi highlight"
++ "handle local enter pencil vi highlight request"
++ "handle local exit pencil vi highlight request"
++ "handle overlay did begin intercepting touches"
++ "handle overlay did end intercepting touches"
++ "handle overlay did make selection"
++ "handle pencil vi enter action from display: %{private}@"
++ "handle pencil vi exit action from display: %{private}@"
++ "handle pencil vi overlay did begin intercepting touches action from display: %{private}@"
++ "handle pencil vi overlay did end intercepting touches action from display: %{private}@"
++ "handle pencil vi overlay did make selection action from display: %{private}@"
++ "handle pencil vi preferences did change"
++ "handle pencil vi toggle action from display: %{private}@"
++ "handle remote pencil vi enter highlight notification"
++ "handle remote pencil vi exit highlight notification"
++ "handle remote pencil vi settings change, pencilVisualIntelligenceEnabled: %{BOOL}d"
++ "handle remote pencil visual intelligence %s highlight notification"
++ "handle toggle pencil vi highlight"
++ "handle visual intelligence button tapped"
++ "ignoring pencil vi action -- unexpected action class: %{public}@"
++ "ignoring pencil vi action -- unrecognized event type: %ld"
++ "initialChrome"
++ "invalidate pencil vi overlay remote alert"
++ "invocationSource"
++ "invoke pencil vi for window scene: %{private}@"
++ "isEnhancedSiriSupported: %{bool}d, reasons: %s"
++ "isEnhancedSiriSupported: false"
++ "kSBUIPresentableShouldBypassScreenSharingUserInfoKey"
++ "lasso.badge.sparkles"
++ "make pencil vi interaction for client app: %@"
++ "make pencil vi interaction for springboard: %@"
++ "no pencil vi interaction found for window scene: %{private}@"
++ "notify %s highlight notification handler: %p"
++ "notify pencil vi settings did change, observer: %{private}@"
++ "overlay remote alert finished tearing down"
++ "pencil vi banner did appear"
++ "pencil vi banner will disappear, reason: %@"
++ "pencil vi banner won't appear, reason: %@"
++ "pencil vi double-tap enabled: %{BOOL}d"
++ "pencil vi double-tap set enabled: %{BOOL}d"
++ "pencil vi interaction: %p, enable pencil interaction: %{BOOL}d, on view: %p, bundle: %{private}@"
++ "pencil vi unsupported: bincompat iOS on visionOS"
++ "pencil vi unsupported: ff"
++ "pencil vi unsupported: siri"
++ "present pencil vi banner"
++ "reclaim pencil vi system focus: %p"
++ "register interaction: %p"
++ "remove handler: %p"
++ "remove pencil hover gesture recognizer"
++ "remove pencil touch down gesture recognizer"
++ "remove pencil vi settings observer: %{private}@"
++ "resign first responder: %{private}@"
++ "send pencil vi action for event type %ld, invocation source %ld via app workspace"
++ "send pencil vi analytics signal: %{private}@, payload: %{private}@"
++ "set pencil double-tap for VI highlight enabled: %{BOOL}d"
++ "set pencil vi highlight enabled: %{BOOL}d, pencilHoverInRange: %{BOOL}d, from bundle id: %{private}@, from invocation: %ld"
++ "set up interaction: %p, view: %p, id: %{private}@"
++ "skip enabling pencil vi highlight -- device is locked"
++ "skip enabling pencil vi highlight -- disallowed app is visible"
++ "skip pencil squeeze for vi highlight -- not currently enabled"
++ "skip pencil tap for vi highlight -- not currently enabled"
++ "skip pencil tap for vi highlight -- squeeze in progress"
++ "skip pencil vi action -- active tool picker visible"
++ "skip pencil vi action -- markup squeeze palette visible"
++ "skip pencil vi action -- no window"
++ "skip pencil vi action -- not allowed in current app: %{private}@"
++ "skip pencil vi analytics signal: %{private}@ -- InputAnalytics unavailable"
++ "softlink:o:path:/System/Library/PrivateFrameworks/InputAnalytics.framework/InputAnalytics"
++ "start observing touch delivery down events"
++ "stop observing touch delivery events"
++ "systemDisplayIdentifier"
++ "tooltip"
++ "touch down occurred in context: %u, pid: %d, bundleId: %{private}@"
++ "unable to find window to install pencil gesture recognizers"
++ "unable to invoke pencil vi -- no window scene found"
++ "unable to invoke pencil vi -- pencil vi not allowed in current app"
++ "unable to read pencil double-tap for vi highlight preference -- unsupported"
++ "unable to send pencil vi action for event type %ld -- no app workspace"
++ "unable to set pencil double-tap for VI highlight setting, error: %@"
++ "unable to set pencil double-tap for vi highlight preference -- unsupported"
++ "underlyingBundleId"
++ "unregister interaction: %p"
++ "v12@?0i8"
++ "vi-state-changed"
++ "\xf2"
+- "\xa2"
+```
