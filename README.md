@@ -27,7 +27,7 @@ release sequence is implied.
 | `iPhone18,1` | [27.3 (24C5037i) → 27.3 (24C5049d)](diffs/27_3_24C5037i_vs_27_3_24C5049d/README.md) | [provenance](manifests/27_3_24C5037i_vs_27_3_24C5049d.json) |
 | `iPhone18,1` | [27.3 (24C5049d) → 27.3 (24C5049f)](diffs/27_3_24C5049d_vs_27_3_24C5049f/README.md) | [provenance](manifests/27_3_24C5049d_vs_27_3_24C5049f.json) |
 | `iPhone18,1` | [27.3 (24C5049f) → 27.3 (24C5058a)](diffs/27_3_24C5049f_vs_27_3_24C5058a/README.md) | [provenance](manifests/27_3_24C5049f_vs_27_3_24C5058a.json) |
-| `iPhone18,1` | [27.3 (24C5058a) → 27.3 (24C65)](diffs/27_3_24C5058a_vs_27_3_24C65/README.md) | [provenance](manifests/27_3_24C5058a_vs_27_3_24C65.json) |
+| `iPhone18,1` | [27.3 (24C65) → 27.3 (24C69)](diffs/27_3_24C65_vs_27_3_24C69/README.md) | [provenance](manifests/27_3_24C65_vs_27_3_24C69.json) |
 
 ## Layout and integrity
 
