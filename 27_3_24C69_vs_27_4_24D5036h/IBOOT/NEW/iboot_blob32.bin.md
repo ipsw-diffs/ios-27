@@ -1,0 +1,5 @@
+## iboot_blob32.bin
+
+- `COFOROSOTO3xz`
+- `PARADBCCECBDEDRECFDIGIRIONDSDURVfihiiiminisitpW`
+- `VKSPSSTSEW/`

@@ -1,0 +1,127 @@
+## CarPlayAssetUI
+
+> `/System/Library/PrivateFrameworks/CarPlayAssetUI.framework/CarPlayAssetUI`
+
+```diff
+
+-510.10.0.0.0
+-  __TEXT.__text: 0x16b734
++511.2.0.0.0
++  __TEXT.__text: 0x16b3dc
+   __TEXT.__objc_methlist: 0x153c
+-  __TEXT.__const: 0xdc04
+-  __TEXT.__constg_swiftt: 0x4a54
++  __TEXT.__const: 0xdc54
++  __TEXT.__constg_swiftt: 0x4a94
+   __TEXT.__swift5_typeref: 0xf190
+   __TEXT.__swift5_builtin: 0x140
+-  __TEXT.__swift5_reflstr: 0x2c18
+-  __TEXT.__swift5_fieldmd: 0x2ecc
++  __TEXT.__swift5_reflstr: 0x2c38
++  __TEXT.__swift5_fieldmd: 0x2ed8
+   __TEXT.__swift5_assocty: 0x1178
+   __TEXT.__swift5_capture: 0x17b8
+   __TEXT.__oslogstring: 0x1b35
+
+   __TEXT.__swift_as_entry: 0x30
+   __TEXT.__swift_as_ret: 0x28
+   __TEXT.__swift_as_cont: 0x5c
+-  __TEXT.__unwind_info: 0x47f8
++  __TEXT.__unwind_info: 0x4810
+   __TEXT.__eh_frame: 0x1ff0
+   __TEXT.__objc_stubs: 0x0
+   __TEXT.__auth_stubs: 0x0
+   __TEXT.__objc_classname: 0x0
+   __TEXT.__objc_methname: 0x0
+   __TEXT.__objc_methtype: 0x0
+-  __DATA_CONST.__const: 0xcd0
++  __DATA_CONST.__const: 0xcf0
+   __DATA_CONST.__objc_classlist: 0x98
+   __DATA_CONST.__objc_protolist: 0x1c0
+   __DATA_CONST.__objc_imageinfo: 0x8
+   __DATA_CONST.__objc_selrefs: 0x1238
+   __DATA_CONST.__objc_protorefs: 0xe0
+-  __DATA_CONST.__got: 0x10b8
++  __DATA_CONST.__got: 0x10c8
+   __AUTH_CONST.__const: 0x6728
+-  __AUTH_CONST.__objc_const: 0x28b0
+-  __AUTH_CONST.__auth_got: 0x26d0
++  __AUTH_CONST.__objc_const: 0x28d0
++  __AUTH_CONST.__auth_got: 0x26c8
+   __AUTH.__objc_data: 0xa88
+-  __AUTH.__data: 0x4228
++  __AUTH.__data: 0x4270
+   __DATA.__data: 0x6af0
+-  __DATA.__bss: 0xa910
++  __DATA.__bss: 0xa920
+   __DATA.__common: 0x318
+   - /System/Library/Frameworks/Combine.framework/Combine
+   - /System/Library/Frameworks/CoreFoundation.framework/CoreFoundation
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  Functions: 7973
+-  Symbols:   19065
++  Functions: 7981
++  Symbols:   19077
+   CStrings:  265
+ 
+Symbols:
++ _$s12CarPlayAsset7DisplayV21remoteUIVisiblePhasesShyAA14VisibilityRuleO010LayoutModeI0V0K0V5PhaseOGvg
++ _$s14CarPlayAssetUI28ClusterTransitionCoordinatorC03setC24AlwaysReportsLayoutPhaseyySbF
++ _$s14CarPlayAssetUI28ClusterTransitionCoordinatorC03setC24AlwaysReportsLayoutPhaseyySbFTj
++ _$s14CarPlayAssetUI28ClusterTransitionCoordinatorC03setC24AlwaysReportsLayoutPhaseyySbFTq
++ _$s14CarPlayAssetUI28ClusterTransitionCoordinatorC20effectiveLayoutPhase0abC014VisibilityRuleO0i4ModeL0V0M0V0J0OSgvg
++ _$s14CarPlayAssetUI28ClusterTransitionCoordinatorC20effectiveLayoutPhase0abC014VisibilityRuleO0i4ModeL0V0M0V0J0OSgvgTj
++ _$s14CarPlayAssetUI28ClusterTransitionCoordinatorC20effectiveLayoutPhase0abC014VisibilityRuleO0i4ModeL0V0M0V0J0OSgvgTq
++ _$s14CarPlayAssetUI28ClusterTransitionCoordinatorC20effectiveLayoutPhase0abC014VisibilityRuleO0i4ModeL0V0M0V0J0OSgvpMV
++ _$s14CarPlayAssetUI28ClusterTransitionCoordinatorC29assetAlwaysReportsLayoutPhaseSbvg
++ _$s14CarPlayAssetUI28ClusterTransitionCoordinatorC29assetAlwaysReportsLayoutPhaseSbvgTj
++ _$s14CarPlayAssetUI28ClusterTransitionCoordinatorC29assetAlwaysReportsLayoutPhaseSbvgTm
++ _$s14CarPlayAssetUI28ClusterTransitionCoordinatorC29assetAlwaysReportsLayoutPhaseSbvgTq
++ _$s14CarPlayAssetUI28ClusterTransitionCoordinatorC29assetAlwaysReportsLayoutPhaseSbvpACTK
++ _$s14CarPlayAssetUI28ClusterTransitionCoordinatorC29assetAlwaysReportsLayoutPhaseSbvpACTk
++ _$s14CarPlayAssetUI28ClusterTransitionCoordinatorC29assetAlwaysReportsLayoutPhaseSbvpACTkTm
++ _$s14CarPlayAssetUI28ClusterTransitionCoordinatorC29assetAlwaysReportsLayoutPhaseSbvpMV
++ _$s14CarPlayAssetUI28ClusterTransitionCoordinatorC30$assetAlwaysReportsLayoutPhase7Combine9PublishedV9PublisherVySb_Gvg
++ _$s14CarPlayAssetUI28ClusterTransitionCoordinatorC30$assetAlwaysReportsLayoutPhase7Combine9PublishedV9PublisherVySb_GvgTj
++ _$s14CarPlayAssetUI28ClusterTransitionCoordinatorC30$assetAlwaysReportsLayoutPhase7Combine9PublishedV9PublisherVySb_GvgTq
++ _$s14CarPlayAssetUI28ClusterTransitionCoordinatorC30$assetAlwaysReportsLayoutPhase7Combine9PublishedV9PublisherVySb_GvpACTk
++ _$s14CarPlayAssetUI28ClusterTransitionCoordinatorC30$assetAlwaysReportsLayoutPhase7Combine9PublishedV9PublisherVySb_GvpMV
++ _$s14CarPlayAssetUI28ClusterTransitionCoordinatorC30_assetAlwaysReportsLayoutPhase33_51BA6A96D9E1E5EADBB098BBDF263D7ELL7Combine9PublishedVySbGvpWvd
++ _$s7SwiftUI23_CompositingGroupEffectVAA12ViewModifierAAMc
++ _$s7SwiftUI23_CompositingGroupEffectVAcA12ViewModifierAAWL
++ _$s7SwiftUI23_CompositingGroupEffectVAcA12ViewModifierAAWl
++ _$s7SwiftUI23_CompositingGroupEffectVMn
++ _$s7SwiftUI23_CompositingGroupEffectVN
++ _$s7SwiftUI4ViewPAAE16compositingGroupQryF
++ ___swift_closure_destructor.326Tm
++ ___swift_closure_destructor.343Tm
++ ___swift_closure_destructor.365Tm
++ _get_witness_table 7SwiftUI4ViewRzlqd0__AaBHD3_AaBPAAE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQOyAA15ModifiedContentVyAHyAHyxAA23_CompositingGroupEffectVGAA08_OpacityL0VGAA18_AnimationModifierVySbGG_SbQo_HO
++ _keypath_set.46Tm
++ _symbolic _____y_____yAAyAAyx_____G_____G_____ySbGG_SbQo_ 7SwiftUI4ViewPAAE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQO AA15ModifiedContentV AA23_CompositingGroupEffectV AA08_OpacityL0V AA18_AnimationModifierV
+- _$s12CarPlayAsset14VisibilityRuleO010LayoutModeE0V0G0V5PhaseO1loiySbAI_AItFZ
+- _$s12CarPlayAsset14VisibilityRuleO010LayoutModeE0V0G0V5PhaseO6values2inSayAIGSNyAIG_tFZ
+- _$s12CarPlayAsset7DisplayV24remoteUIAdditionalPhasesSayAA14VisibilityRuleO010LayoutModeI0V0K0V5PhaseOGSgvg
+- _$s14CarPlayAssetUI10LayoutViewV21remoteUIVisiblePhases33_CBECB6783AF347936C78B960D9765265LLShy0abC014VisibilityRuleO0e4ModeP0V0Q0V5PhaseOGvg
+- _$s14CarPlayAssetUI28ClusterTransitionCoordinatorC27transitioningRequestContentSbvgTm
+- _$s14CarPlayAssetUI28ClusterTransitionCoordinatorC27transitioningRequestContentSbvpACTkTm
+- _$sSh5unionyShyxGqd__n7ElementQyd__RszSTRd__lF12CarPlayAsset14VisibilityRuleO010LayoutModeG0V0I0V5PhaseO_SayAMGTg5Tf4gn_n
+- _$sSh8_VariantV6insertySb8inserted_x17memberAfterInserttxnF12CarPlayAsset14VisibilityRuleO010LayoutModeK0V0M0V5PhaseO_Tg5
+- _$sShyShyxGqd__nc7ElementQyd__RszSTRd__lufC12CarPlayAsset14VisibilityRuleO010LayoutModeF0V0H0V5PhaseO_SayALGTt0g5Tf4g_n
+- _$ss10_NativeSetV13copyAndResize8capacityySi_tF12CarPlayAsset14VisibilityRuleO010LayoutModeK0V0M0V5PhaseO_Tg5
+- _$ss10_NativeSetV4copyyyF14CarPlayAssetUI12DeckActivityO_Tg5Tm
+- _$ss10_NativeSetV6resize8capacityySi_tF12CarPlayAsset14VisibilityRuleO010LayoutModeI0V0K0V5PhaseO_Tg5
+- _$ss10_NativeSetV9insertNew_2at8isUniqueyxn_s10_HashTableV6BucketVSbtF12CarPlayAsset14VisibilityRuleO010LayoutModeO0V0Q0V5PhaseO_Tg5
+- _$ss11_SetStorageCy12CarPlayAsset14VisibilityRuleO010LayoutModeG0V0I0V5PhaseOGMR
+- _$ss11_SetStorageCy12CarPlayAsset14VisibilityRuleO010LayoutModeG0V0I0V5PhaseOGMd
+- ___swift_closure_destructor.314Tm
+- ___swift_closure_destructor.331Tm
+- ___swift_closure_destructor.353Tm
+- _get_witness_table 7SwiftUI4ViewRzlqd0__AaBHD3_AaBPAAE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQOyAA15ModifiedContentVyAHyxAA14_OpacityEffectVGAA18_AnimationModifierVySbGG_SbQo_HO
+- _keypath_set.40Tm
+- _symbolic _____y_____G s11_SetStorageC 12CarPlayAsset14VisibilityRuleO010LayoutModeG0V0I0V5PhaseO
+- _symbolic _____y_____yAAyx_____G_____ySbGG_SbQo_ 7SwiftUI4ViewPAAE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQO AA15ModifiedContentV AA14_OpacityEffectV AA18_AnimationModifierV
+```

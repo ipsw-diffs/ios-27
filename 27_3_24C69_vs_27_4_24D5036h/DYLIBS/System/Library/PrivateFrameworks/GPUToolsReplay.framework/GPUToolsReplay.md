@@ -1,0 +1,541 @@
+## GPUToolsReplay
+
+> `/System/Library/PrivateFrameworks/GPUToolsReplay.framework/GPUToolsReplay`
+
+```diff
+
+-2027.2.5.0.0
+-  __TEXT.__text: 0x422c18
++2027.3.1.0.0
++  __TEXT.__text: 0x4233d0
+   __TEXT.__init_offsets: 0x10
+-  __TEXT.__objc_methlist: 0x7bcc
+-  __TEXT.__const: 0xa610
+-  __TEXT.__oslogstring: 0x1884
+-  __TEXT.__cstring: 0x10e258
+-  __TEXT.__gcc_except_tab: 0x173d4
++  __TEXT.__objc_methlist: 0x7bfc
++  __TEXT.__const: 0xa5c8
++  __TEXT.__oslogstring: 0x189b
++  __TEXT.__cstring: 0x10e342
++  __TEXT.__gcc_except_tab: 0x17444
+   __TEXT.__ustring: 0x4f6
+-  __TEXT.__unwind_info: 0x5958
++  __TEXT.__unwind_info: 0x59a0
+   __TEXT.__objc_stubs: 0x0
+   __TEXT.__auth_stubs: 0x0
+   __TEXT.__objc_classname: 0x0
+
+   __DATA_CONST.__objc_catlist: 0x30
+   __DATA_CONST.__objc_protolist: 0x188
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x6970
++  __DATA_CONST.__objc_selrefs: 0x6990
+   __DATA_CONST.__objc_protorefs: 0xc0
+   __DATA_CONST.__objc_superrefs: 0x268
+   __DATA_CONST.__objc_arraydata: 0xba0
+   __DATA_CONST.__got: 0x990
+   __AUTH_CONST.__const: 0x1a48
+-  __AUTH_CONST.__cfstring: 0xfa40
+-  __AUTH_CONST.__objc_const: 0xbf98
++  __AUTH_CONST.__cfstring: 0xfae0
++  __AUTH_CONST.__objc_const: 0xc018
+   __AUTH_CONST.__weak_auth_got: 0x28
+   __AUTH_CONST.__objc_intobj: 0x738
+   __AUTH_CONST.__objc_arrayobj: 0x270
+
+   __AUTH.__objc_data: 0x19a0
+   __AUTH.__thread_vars: 0x78
+   __AUTH.__thread_bss: 0x1088
+-  __DATA.__objc_ivar: 0x7a0
++  __DATA.__objc_ivar: 0x7ac
+   __DATA.__data: 0x2548
+   __DATA.__bss: 0x1528
+   __DATA.__common: 0x51
+
+   - /usr/lib/libcompression.dylib
+   - /usr/lib/libobjc.A.dylib
+   - /usr/lib/libz.1.dylib
+-  Functions: 7326
+-  Symbols:   9241
+-  CStrings:  18424
++  Functions: 7367
++  Symbols:   9285
++  CStrings:  18429
+ 
+Symbols:
++ -[GTMTLReplayObjectMap defaultCommandQueueWaitEvent]
++ -[GTMTLReplayObjectMap defaultCommandQueueWaitValue]
++ -[GTMTLReplayObjectMap setDefaultCommandQueueWaitEvent:]
++ -[GTMTLReplayObjectMap setDefaultCommandQueueWaitValue:]
++ GCC_except_table1157
++ GCC_except_table1160
++ GCC_except_table1163
++ GCC_except_table1165
++ GCC_except_table1190
++ GCC_except_table1193
++ GCC_except_table1196
++ GCC_except_table1205
++ GCC_except_table1211
++ GCC_except_table1217
++ GCC_except_table1230
++ GCC_except_table1241
++ GCC_except_table1247
++ GCC_except_table1251
++ GCC_except_table1257
++ GCC_except_table1269
++ GCC_except_table1274
++ GCC_except_table1282
++ GCC_except_table1286
++ GCC_except_table1292
++ GCC_except_table1299
++ GCC_except_table1301
++ GCC_except_table1309
++ GCC_except_table1311
++ GCC_except_table1316
++ GCC_except_table1320
++ GCC_except_table1336
++ GCC_except_table1338
++ GCC_except_table1342
++ GCC_except_table1357
++ GCC_except_table1365
++ GCC_except_table1367
++ GCC_except_table1370
++ GCC_except_table1375
++ GCC_except_table1390
++ GCC_except_table1402
++ GCC_except_table1407
++ GCC_except_table1436
++ GCC_except_table1449
++ GCC_except_table1453
++ GCC_except_table1461
++ GCC_except_table1525
++ GCC_except_table1638
++ GCC_except_table1661
++ GCC_except_table1716
++ GCC_except_table1741
++ GCC_except_table1779
++ GCC_except_table1781
++ GCC_except_table1789
++ GCC_except_table1791
++ GCC_except_table1793
++ GCC_except_table1795
++ GCC_except_table1797
++ GCC_except_table1806
++ GCC_except_table1833
++ GCC_except_table1834
++ GCC_except_table1835
++ GCC_except_table1840
++ GCC_except_table1946
++ GCC_except_table1951
++ GCC_except_table1953
++ GCC_except_table1959
++ GCC_except_table1960
++ GCC_except_table1964
++ GCC_except_table1970
++ GCC_except_table1971
++ GCC_except_table1972
++ GCC_except_table1977
++ GCC_except_table1979
++ GCC_except_table1987
++ GCC_except_table2025
++ GCC_except_table2047
++ GCC_except_table2048
++ GCC_except_table2055
++ GCC_except_table2123
++ GCC_except_table2137
++ GCC_except_table2138
++ GCC_except_table2160
++ GCC_except_table2161
++ GCC_except_table2179
++ GCC_except_table2180
++ GCC_except_table2181
++ GCC_except_table2188
++ GCC_except_table2190
++ GCC_except_table2202
++ GCC_except_table2203
++ GCC_except_table2207
++ GCC_except_table2208
++ GCC_except_table2218
++ GCC_except_table2257
++ GCC_except_table2259
++ GCC_except_table2261
++ GCC_except_table2263
++ GCC_except_table2281
++ GCC_except_table2297
++ GCC_except_table2309
++ GCC_except_table2318
++ GCC_except_table2323
++ GCC_except_table2328
++ GCC_except_table2338
++ GCC_except_table2340
++ GCC_except_table2342
++ GCC_except_table2347
++ GCC_except_table2348
++ GCC_except_table2349
++ GCC_except_table2354
++ GCC_except_table2360
++ GCC_except_table2361
++ GCC_except_table2366
++ GCC_except_table2376
++ GCC_except_table2377
++ GCC_except_table2378
++ GCC_except_table2385
++ GCC_except_table2386
++ GCC_except_table2387
++ GCC_except_table2400
++ GCC_except_table2401
++ GCC_except_table2407
++ GCC_except_table2408
++ GCC_except_table2409
++ GCC_except_table2416
++ GCC_except_table2421
++ GCC_except_table2422
++ GCC_except_table2426
++ GCC_except_table2427
++ GCC_except_table2431
++ GCC_except_table2438
++ GCC_except_table2445
++ GCC_except_table2446
++ GCC_except_table2451
++ GCC_except_table2456
++ GCC_except_table2465
++ GCC_except_table2804
++ GCC_except_table2809
++ GCC_except_table2880
++ GCC_except_table2884
++ GCC_except_table2890
++ GCC_except_table2907
++ GCC_except_table2914
++ GCC_except_table2934
++ GCC_except_table2937
++ GCC_except_table2949
++ GCC_except_table2964
++ GCC_except_table2965
++ GCC_except_table2974
++ GCC_except_table2982
++ GCC_except_table2988
++ GCC_except_table3011
++ GCC_except_table3020
++ GCC_except_table3024
++ GCC_except_table3025
++ GCC_except_table3046
++ GCC_except_table3051
++ GCC_except_table3052
++ GCC_except_table3063
++ GCC_except_table3064
++ GCC_except_table3094
++ GCC_except_table3101
++ GCC_except_table3102
++ GCC_except_table3109
++ GCC_except_table3116
++ GCC_except_table3121
++ GCC_except_table3154
++ GCC_except_table3159
++ GCC_except_table3160
++ GCC_except_table3292
++ _ConvertResourceIdentifier
++ _GTCoreIntervalTree_addNode
++ _GTCoreIntervalTree_alloc
++ _GTCoreIntervalTree_build
++ _GTCoreIntervalTree_finalize
++ _GTCoreIntervalTree_queryAll
++ _GTFenum_isCommandBufferEncodeWaitForEvent
++ _GTMTLCoreSync_lock
++ _GTMTLCoreSync_signalGPU_MTL3_unsafe
++ _GTMTLCoreSync_unlock
++ _GTMTLGPUAddressResource_buildTree
++ _GTMTLGPUAddressResource_getLength
++ _GTMTLGPUAddressResource_getStart
++ _GTMTLGPUAddressResults_closestChild
++ _GTMTLGPUAddressResults_collect
++ _GTMTLGPUAddressResults_collectAliveObject
++ _GTMTLGPUAddressResults_filterByType
++ _GTMTLGPUAddressResults_getBuffers
++ _GTMTLGPUAddressResults_getVisibleFunctionTables
++ _GTMTLGPUAddressResults_make
++ _GTMTLGPUAddressResults_pick
++ _GTMTLIndirectCommandResources_atFunctionIndex
++ _GTMTLIndirectCommandResources_computePipelineIdForUniqueIdentifier
++ _GTMTLIndirectCommandResources_depthStencilStateIdForUniqueIdentifier
++ _GTMTLIndirectCommandResources_make
++ _GTMTLIndirectCommandResources_renderPipelineIdForUniqueIdentifier
++ _GTMTLIndirectResourceArchive_convertResourceIdentifiers
++ _GTMTLIndirectResourceArchive_setFromTypeArrays
++ _GTMTLIndirectResources_accelerationStructuresArray
++ _GTMTLIndirectResources_accelerationStructuresByKey
++ _GTMTLIndirectResources_addressTypes
++ _GTMTLIndirectResources_computePipelineStatesArray
++ _GTMTLIndirectResources_computePipelineStatesByKey
++ _GTMTLIndirectResources_depthStencilStatesArray
++ _GTMTLIndirectResources_depthStencilStatesByKey
++ _GTMTLIndirectResources_functionHandlesArray
++ _GTMTLIndirectResources_functionHandlesByKey
++ _GTMTLIndirectResources_gpuAddressResource
++ _GTMTLIndirectResources_gpuAddressResourcesArray
++ _GTMTLIndirectResources_indirectCommandBuffersArray
++ _GTMTLIndirectResources_indirectCommandBuffersByKey
++ _GTMTLIndirectResources_intersectionFunctionTablesArray
++ _GTMTLIndirectResources_intersectionFunctionTablesByKey
++ _GTMTLIndirectResources_make
++ _GTMTLIndirectResources_makeTextureViewPoolArray
++ _GTMTLIndirectResources_makeWithArchive
++ _GTMTLIndirectResources_renderPipelineStatesArray
++ _GTMTLIndirectResources_renderPipelineStatesByKey
++ _GTMTLIndirectResources_resourcesForGPUVirtualAddress
++ _GTMTLIndirectResources_samplerStatesArray
++ _GTMTLIndirectResources_samplerStatesByKey
++ _GTMTLIndirectResources_tensorsArray
++ _GTMTLIndirectResources_tensorsByKey
++ _GTMTLIndirectResources_textureViewPoolsByResourceID
++ _GTMTLIndirectResources_texturesArray
++ _GTMTLIndirectResources_texturesByKey
++ _GTMTLIndirectResources_visibleFunctionTablesArray
++ _GTMTLIndirectResources_visibleFunctionTablesByKey
++ _GTMTLPageFault_describeResource
++ _GTMTLReplay_newCommandBuffer
++ _MakeIndirectResourceLookups
++ _OBJC_IVAR_$_GTMTLReplayObjectMap._defaultCommandQueueWaitEvent
++ _OBJC_IVAR_$_GTMTLReplayObjectMap._defaultCommandQueueWaitValue
++ _OBJC_IVAR_$_GTResourceBindingProvider._gpuAddressResults
++ __ZL10RemapArrayPK18apr_array_header_tPK20GTMTLReplayObjectMapP13objc_selectorP10apr_pool_t
++ __ZL12RemapArrayIfbP18apr_array_header_tPK20GTMTLReplayObjectMapP13objc_selectorP10apr_pool_t
++ __ZL28IndirectResourcesByTypeIndexRK22GTMTLIndirectResourcesiP10apr_pool_t
++ __ZL35RenderPipelineIdForUniqueIdentifierRK22GTMTLIndirectResourcesyP10apr_pool_t
++ _buildSubtree
++ _compareNodes
++ _lookup_resource
++ _queryAllImpl
+- GCC_except_table1156
+- GCC_except_table1159
+- GCC_except_table1162
+- GCC_except_table1164
+- GCC_except_table1189
+- GCC_except_table1191
+- GCC_except_table1195
+- GCC_except_table1204
+- GCC_except_table1210
+- GCC_except_table1216
+- GCC_except_table1229
+- GCC_except_table1237
+- GCC_except_table1245
+- GCC_except_table1250
+- GCC_except_table1254
+- GCC_except_table1268
+- GCC_except_table1273
+- GCC_except_table1276
+- GCC_except_table1284
+- GCC_except_table1290
+- GCC_except_table1297
+- GCC_except_table1300
+- GCC_except_table1302
+- GCC_except_table1310
+- GCC_except_table1314
+- GCC_except_table1319
+- GCC_except_table1327
+- GCC_except_table1337
+- GCC_except_table1341
+- GCC_except_table1356
+- GCC_except_table1359
+- GCC_except_table1366
+- GCC_except_table1368
+- GCC_except_table1374
+- GCC_except_table1387
+- GCC_except_table1392
+- GCC_except_table1406
+- GCC_except_table1435
+- GCC_except_table1448
+- GCC_except_table1452
+- GCC_except_table1460
+- GCC_except_table1524
+- GCC_except_table1637
+- GCC_except_table1659
+- GCC_except_table1715
+- GCC_except_table1740
+- GCC_except_table1771
+- GCC_except_table1792
+- GCC_except_table1794
+- GCC_except_table1796
+- GCC_except_table1798
+- GCC_except_table1800
+- GCC_except_table1809
+- GCC_except_table1836
+- GCC_except_table1837
+- GCC_except_table1841
+- GCC_except_table1843
+- GCC_except_table1955
+- GCC_except_table1956
+- GCC_except_table1957
+- GCC_except_table1962
+- GCC_except_table1963
+- GCC_except_table1967
+- GCC_except_table1974
+- GCC_except_table1976
+- GCC_except_table1981
+- GCC_except_table1983
+- GCC_except_table1985
+- GCC_except_table1990
+- GCC_except_table2027
+- GCC_except_table2053
+- GCC_except_table2054
+- GCC_except_table2057
+- GCC_except_table2125
+- GCC_except_table2141
+- GCC_except_table2142
+- GCC_except_table2163
+- GCC_except_table2164
+- GCC_except_table2184
+- GCC_except_table2185
+- GCC_except_table2186
+- GCC_except_table2193
+- GCC_except_table2194
+- GCC_except_table2205
+- GCC_except_table2213
+- GCC_except_table2214
+- GCC_except_table2215
+- GCC_except_table2224
+- GCC_except_table2260
+- GCC_except_table2269
+- GCC_except_table2273
+- GCC_except_table2274
+- GCC_except_table2284
+- GCC_except_table2303
+- GCC_except_table2312
+- GCC_except_table2324
+- GCC_except_table2326
+- GCC_except_table2334
+- GCC_except_table2343
+- GCC_except_table2344
+- GCC_except_table2345
+- GCC_except_table2351
+- GCC_except_table2353
+- GCC_except_table2355
+- GCC_except_table2357
+- GCC_except_table2363
+- GCC_except_table2364
+- GCC_except_table2369
+- GCC_except_table2379
+- GCC_except_table2383
+- GCC_except_table2384
+- GCC_except_table2395
+- GCC_except_table2397
+- GCC_except_table2402
+- GCC_except_table2404
+- GCC_except_table2406
+- GCC_except_table2413
+- GCC_except_table2417
+- GCC_except_table2418
+- GCC_except_table2419
+- GCC_except_table2424
+- GCC_except_table2425
+- GCC_except_table2430
+- GCC_except_table2434
+- GCC_except_table2435
+- GCC_except_table2441
+- GCC_except_table2449
+- GCC_except_table2454
+- GCC_except_table2458
+- GCC_except_table2459
+- GCC_except_table2466
+- GCC_except_table2801
+- GCC_except_table2806
+- GCC_except_table2878
+- GCC_except_table2882
+- GCC_except_table2886
+- GCC_except_table2905
+- GCC_except_table2912
+- GCC_except_table2921
+- GCC_except_table2928
+- GCC_except_table2947
+- GCC_except_table2962
+- GCC_except_table2963
+- GCC_except_table2972
+- GCC_except_table2980
+- GCC_except_table2986
+- GCC_except_table3009
+- GCC_except_table3018
+- GCC_except_table3019
+- GCC_except_table3022
+- GCC_except_table3044
+- GCC_except_table3045
+- GCC_except_table3048
+- GCC_except_table3060
+- GCC_except_table3061
+- GCC_except_table3092
+- GCC_except_table3095
+- GCC_except_table3096
+- GCC_except_table3107
+- GCC_except_table3114
+- GCC_except_table3119
+- GCC_except_table3152
+- GCC_except_table3157
+- GCC_except_table3158
+- GCC_except_table3290
+- _GTMTLGPUAddressResource_resourceForGPUAddress
+- _GTMTLGPUAddressResource_translateToResourceOffset
+- _GTMTLIndirectResources_allResourcesByKey
+- _GTMTLIndirectResources_computePipelineIdForGPUResourceID
+- _GTMTLIndirectResources_computePipelineIdForUniqueIdentifier
+- _GTMTLIndirectResources_depthStencilStateIdForUniqueIdentifier
+- _GTMTLIndirectResources_optimize
+- _GTMTLIndirectResources_optimizeByKey
+- _GTMTLIndirectResources_rehash
+- _GTMTLIndirectResources_renderPipelineIdForGPUResourceID
+- _GTMTLIndirectResources_renderPipelineIdForUniqueIdentifier
+- _GTMTLIndirectResources_resourceForGPUAddress
+- _GTMTLResourceViewPoolResource_fillHashMapByKey_apr_array
+- _GTMTLResourceViewPoolResource_getKey
+- _GTMTLUniqueIdentifierResource_fillHashMap
+- _GTMTLUniqueIdentifierResource_fillHashMapByKey
+- _GTMTLUniqueIdentifierResource_fillHashMapByKey_apr_ht
+- _GTMTLUniqueIdentifierResource_getKey
+- _GTMTLUniqueIdentifierResource_resourceForGPUResourceIDWithType
+- _GTSMMTLBuffer_gpuAddressArray
+- _GTSMMTLComputePipelineState_uniqueIdentifierArray
+- _GTSMMTLContext_indirectCommandBufferResources
+- _GTSMMTLDepthStencilState_uniqueIdentifierArray
+- _GTSMMTLPipelineState_sortIndirectResources
+- _GTSMMTLRenderPipelineState_uniqueIdentifierArray
+- _NewCommandBuffer
+- __ZL12RemapHashmapP10apr_hash_tPK20GTMTLReplayObjectMapP13objc_selector25GTMTLIndirectResourcesKeyP10apr_pool_t
+- __ZL30CompareGTMTLGPUAddressResourceRK23GTMTLGPUAddressResourceS1_
+- __ZNSt3__111__introsortINS_17_ClassicAlgPolicyERPFbRK23GTMTLGPUAddressResourceS4_EPS2_Lb0EEEvT1_S9_T0_NS_15iterator_traitsIS9_E15difference_typeEb
+- __ZNSt3__111__sift_downB9fqn220106INS_17_ClassicAlgPolicyELb0ERPFbRK23GTMTLGPUAddressResourceS4_EPS2_EEvT2_OT1_NS_15iterator_traitsIS9_E15difference_typeESE_
+- __ZNSt3__127__insertion_sort_incompleteB9fqn220106INS_17_ClassicAlgPolicyERPFbRK23GTMTLGPUAddressResourceS4_EPS2_EEbT1_S9_T0_
+- __ZNSt3__17__sort5B9fqn220106INS_17_ClassicAlgPolicyERPFbRK23GTMTLGPUAddressResourceS4_EPS2_Li0EEEvT1_S9_S9_S9_S9_T0_
+- _apr_hash_this
+CStrings:
++ "/Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/GPUToolsDevice/GPUTools/GPUToolsDevice/data_source/GTDataSource_argumentBuffers.c:174"
++ "/Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/GPUToolsDevice/GPUTools/GPUToolsDevice/data_source/GTDataSource_argumentBuffers.c:202"
++ "/Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/GPUToolsDevice/GPUTools/GTMTLCapture/core/GTCoreMetal.m:464"
++ "/Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/GPUToolsDevice/GPUTools/GTMTLCapture/replayer/GTMTLReplay_accessTracking.mm:1899"
++ "/Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/GPUToolsDevice/GPUTools/GTMTLCapture/replayer/GTMTLReplay_argumentBuffers.m:2007"
++ "/Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/GPUToolsDevice/GPUTools/GTMTLCapture/replayer/GTMTLReplay_indirectResources.mm:146"
++ "/Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/GPUToolsDevice/GPUTools/GTMTLCapture/replayer/GTMTLReplay_indirectResources.mm:76"
++ "/Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/GPUToolsDevice/GPUTools/GTMTLCapture/replayer/GTMTLReplay_loadArchive.m:2479"
++ "/Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/GPUToolsDevice/GPUTools/GTMTLCapture/replayer/GTMTLReplay_shaderDebugger_internal.m:2203"
++ "/Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/GPUToolsDevice/GPUTools/GTMTLCapture/replayer/GTMTLReplay_shaderDebugger_internal.m:6010"
++ "/Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/GPUToolsDevice/GPUTools/GTMTLCapture/trackers/GTResourceBinding.m:159"
++ "/Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/GPUToolsDevice/GPUTools/GTMTLCapture/trackers/GTResourceBinding.m:3128"
++ "0xffffc0e9"
++ "0xffffc0ea"
++ "BuildIndirectResources"
++ "GTMTLReplay_commitCommandBuffer"
++ "GTMTLReplay_commitCommandBufferAndWaitUntilSubmitted"
++ "com.apple.gputools.DefaultCommandQueueWaitEvent"
++ "visible function table"
+- "/Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/GPUToolsDevice/GPUTools/GPUToolsDevice/data_source/GTDataSource_argumentBuffers.c:216"
+- "/Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/GPUToolsDevice/GPUTools/GTMTLCapture/core/GTCoreMetal.m:456"
+- "/Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/GPUToolsDevice/GPUTools/GTMTLCapture/replayer/GTMTLReplay_accessTracking.mm:6984"
+- "/Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/GPUToolsDevice/GPUTools/GTMTLCapture/replayer/GTMTLReplay_accessTracking.mm:7007"
+- "/Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/GPUToolsDevice/GPUTools/GTMTLCapture/replayer/GTMTLReplay_argumentBuffers.m:2102"
+- "/Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/GPUToolsDevice/GPUTools/GTMTLCapture/replayer/GTMTLReplay_indirectResources.mm:109"
+- "/Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/GPUToolsDevice/GPUTools/GTMTLCapture/replayer/GTMTLReplay_loadArchive.m:2478"
+- "/Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/GPUToolsDevice/GPUTools/GTMTLCapture/replayer/GTMTLReplay_shaderDebugger_internal.m:2184"
+- "/Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/GPUToolsDevice/GPUTools/GTMTLCapture/replayer/GTMTLReplay_shaderDebugger_internal.m:5991"
+- "/Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/GPUToolsDevice/GPUTools/GTMTLCapture/trackers/GTResourceBinding.m:158"
+- "/Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/GPUToolsDevice/GPUTools/GTMTLCapture/trackers/GTResourceBinding.m:3013"
+- "InternalCommandBuffer"
+- "kDYFEMTLCommandBuffer_computeCommandEncoderWithParallelExecution"
+- "kDYFEMTLComputeCommandEncoder_dispatchBarrier"
+```
