@@ -12,9 +12,16 @@ release sequence is implied.
 
 | Device | Comparison | Manifest |
 | --- | --- | --- |
+| `iPhone18,1` | [26.5 (23F77) → 27.0 (24A5355q)](diffs/26_5_23F77_vs_27_0_24A5355q/README.md) | [provenance](manifests/26_5_23F77_vs_27_0_24A5355q.json) |
 | `iPhone18,1` | [27.0 (24A435) → 27.0 (24A437)](diffs/27_0_24A435_vs_27_0_24A437/README.md) | [provenance](manifests/27_0_24A435_vs_27_0_24A437.json) |
 | `iPhone18,1` | [27.0 (24A437) → 27.0.1 (24A446)](diffs/27_0_24A437_vs_27_0_1_24A446/README.md) | [provenance](manifests/27_0_24A437_vs_27_0_1_24A446.json) |
 | `iPhone18,1` | [27.0 (24A437) → 27.2 (24B5084k)](diffs/27_0_24A437_vs_27_2_24B5084k/README.md) | [provenance](manifests/27_0_24A437_vs_27_2_24B5084k.json) |
+| `iPhone18,1` | [27.0 (24A5355q) → 27.0 (24A5370h)](diffs/27_0_24A5355q_vs_27_0_24A5370h/README.md) | [provenance](manifests/27_0_24A5355q_vs_27_0_24A5370h.json) |
+| `iPhone18,1` | [27.0 (24A5370h) → 27.0 (24A5380h)](diffs/27_0_24A5370h_vs_27_0_24A5380h/README.md) | [provenance](manifests/27_0_24A5370h_vs_27_0_24A5380h.json) |
+| `iPhone18,1` | [27.0 (24A5380h) → 27.0 (24A5390f)](diffs/27_0_24A5380h_vs_27_0_24A5390f/README.md) | [provenance](manifests/27_0_24A5380h_vs_27_0_24A5390f.json) |
+| `iPhone18,1` | [27.0 (24A5390f) → 27.0 (24A5408d)](diffs/27_0_24A5390f_vs_27_0_24A5408d/README.md) | [provenance](manifests/27_0_24A5390f_vs_27_0_24A5408d.json) |
+| `iPhone18,1` | [27.0 (24A5408d) → 27.0 (24A5418b)](diffs/27_0_24A5408d_vs_27_0_24A5418b/README.md) | [provenance](manifests/27_0_24A5408d_vs_27_0_24A5418b.json) |
+| `iPhone18,1` | [27.0 (24A5418b) → 27.0 (24A5424a)](diffs/27_0_24A5418b_vs_27_0_24A5424a/README.md) | [provenance](manifests/27_0_24A5418b_vs_27_0_24A5424a.json) |
 | `iPhone18,1` | [27.0 (24A5424a) → 27.0 (24A5430a)](diffs/27_0_24A5424a_vs_27_0_24A5430a/README.md) | [provenance](manifests/27_0_24A5424a_vs_27_0_24A5430a.json) |
 | `iPhone18,1` | [27.0 (24A5430a) → 27.0 (24A435)](diffs/27_0_24A5430a_vs_27_0_24A435/README.md) | [provenance](manifests/27_0_24A5430a_vs_27_0_24A435.json) |
 | `iPhone18,1` | [27.2 (24B115) → 27.2 (24B119)](diffs/27_2_24B115_vs_27_2_24B119/README.md) | [provenance](manifests/27_2_24B115_vs_27_2_24B119.json) |
@@ -27,6 +34,7 @@ release sequence is implied.
 | `iPhone18,1` | [27.3 (24C5037i) → 27.3 (24C5049d)](diffs/27_3_24C5037i_vs_27_3_24C5049d/README.md) | [provenance](manifests/27_3_24C5037i_vs_27_3_24C5049d.json) |
 | `iPhone18,1` | [27.3 (24C5049d) → 27.3 (24C5049f)](diffs/27_3_24C5049d_vs_27_3_24C5049f/README.md) | [provenance](manifests/27_3_24C5049d_vs_27_3_24C5049f.json) |
 | `iPhone18,1` | [27.3 (24C5049f) → 27.3 (24C5058a)](diffs/27_3_24C5049f_vs_27_3_24C5058a/README.md) | [provenance](manifests/27_3_24C5049f_vs_27_3_24C5058a.json) |
+| `iPhone18,1` | [27.3 (24C5058a) → 27.3 (24C65)](diffs/27_3_24C5058a_vs_27_3_24C65/README.md) | [provenance](manifests/27_3_24C5058a_vs_27_3_24C65.json) |
 | `iPhone18,1` | [27.3 (24C65) → 27.3 (24C69)](diffs/27_3_24C65_vs_27_3_24C69/README.md) | [provenance](manifests/27_3_24C65_vs_27_3_24C69.json) |
 
 ## Layout and integrity
