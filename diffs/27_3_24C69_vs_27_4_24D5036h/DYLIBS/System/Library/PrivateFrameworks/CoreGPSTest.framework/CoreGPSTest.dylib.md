@@ -1,0 +1,104 @@
+## CoreGPSTest.dylib
+
+> `/System/Library/PrivateFrameworks/CoreGPSTest.framework/CoreGPSTest.dylib`
+
+### Sections with Same Size but Changed Content
+
+- `__TEXT.__oslogstring`
+
+```diff
+
+-369.0.1.0.0
+-  __TEXT.__text: 0x67450
++375.0.2.0.0
++  __TEXT.__text: 0x67030
+   __TEXT.__init_offsets: 0xc
+   __TEXT.__objc_methlist: 0x164
+-  __TEXT.__const: 0x6580
+-  __TEXT.__gcc_except_tab: 0x398c
++  __TEXT.__const: 0x6390
++  __TEXT.__gcc_except_tab: 0x3960
+   __TEXT.__oslogstring: 0xaa81
+   __TEXT.__constg_swiftt: 0x408
+   __TEXT.__swift5_typeref: 0x18a
+   __TEXT.__swift5_reflstr: 0x8f
+   __TEXT.__swift5_fieldmd: 0x16c
+   __TEXT.__swift5_capture: 0x120
+-  __TEXT.__cstring: 0x5283
++  __TEXT.__cstring: 0x51ce
+   __TEXT.__swift5_proto: 0xc
+   __TEXT.__swift5_types: 0x30
+   __TEXT.__swift5_builtin: 0x14
+   __TEXT.__swift5_protos: 0x8
+-  __TEXT.__unwind_info: 0x2828
++  __TEXT.__unwind_info: 0x27f8
+   __TEXT.__eh_frame: 0x640
+   __TEXT.__objc_stubs: 0x0
+   __TEXT.__auth_stubs: 0x0
+
+   __DATA_CONST.__objc_selrefs: 0x298
+   __DATA_CONST.__objc_superrefs: 0x8
+   __DATA_CONST.__got: 0x230
+-  __AUTH_CONST.__const: 0x5260
++  __AUTH_CONST.__const: 0x5180
+   __AUTH_CONST.__cfstring: 0x13c0
+   __AUTH_CONST.__objc_const: 0x958
+   __AUTH_CONST.__weak_auth_got: 0x20
+
+   - /usr/lib/swift/libswiftXPC.dylib
+   - /usr/lib/swift/libswift_Builtin_float.dylib
+   - /usr/lib/swift/libswiftos.dylib
+-  Functions: 2692
+-  Symbols:   4327
++  Functions: 2676
++  Symbols:   4302
+   CStrings:  1371
+ 
+Symbols:
++ GCC_except_table57
++ GCC_except_table69
++ GCC_except_table73
++ __ZN16GnssDeviceCommon20timeTransferCallbackEN4gnss6ResultENS0_16TimeTransferDataE
++ __ZN16GnssDeviceCommon26timeTransferCallbackHelperEN4gnss6ResultENS0_16TimeTransferDataE
+- GCC_except_table66
+- GCC_except_table72
+- __ZNKSt3__110__function6__funcIZN16GnssDeviceCommon30timeTransferPulseMarkHalHelperEN7GnssHal21TimeTransferPulseMarkEE3$_0FvvEE11target_typeEv
+- __ZNKSt3__110__function6__funcIZN16GnssDeviceCommon30timeTransferPulseMarkHalHelperEN7GnssHal21TimeTransferPulseMarkEE3$_0FvvEE6targetERKSt9type_info
+- __ZNKSt3__110__function6__funcIZN16GnssDeviceCommon30timeTransferPulseMarkHalHelperEN7GnssHal21TimeTransferPulseMarkEE3$_0FvvEE7__cloneEPNS0_6__baseIS6_EE
+- __ZNKSt3__110__function6__funcIZN16GnssDeviceCommon30timeTransferPulseMarkHalHelperEN7GnssHal21TimeTransferPulseMarkEE3$_0FvvEE7__cloneEv
+- __ZNKSt3__110__function6__funcIZZN16GnssDeviceCommon26setTimeTransferPulseHelperENS_8functionIFvN4gnss6ResultEEEEENK3$_0clES5_NS4_16TimeTransferDataEEUlvE_FvvEE11target_typeEv
+- __ZNKSt3__110__function6__funcIZZN16GnssDeviceCommon26setTimeTransferPulseHelperENS_8functionIFvN4gnss6ResultEEEEENK3$_0clES5_NS4_16TimeTransferDataEEUlvE_FvvEE6targetERKSt9type_info
+- __ZNKSt3__110__function6__funcIZZN16GnssDeviceCommon26setTimeTransferPulseHelperENS_8functionIFvN4gnss6ResultEEEEENK3$_0clES5_NS4_16TimeTransferDataEEUlvE_FvvEE7__cloneEPNS0_6__baseISB_EE
+- __ZNKSt3__110__function6__funcIZZN16GnssDeviceCommon26setTimeTransferPulseHelperENS_8functionIFvN4gnss6ResultEEEEENK3$_0clES5_NS4_16TimeTransferDataEEUlvE_FvvEE7__cloneEv
+- __ZNSt3__110__function6__funcIZN16GnssDeviceCommon30timeTransferPulseMarkHalHelperEN7GnssHal21TimeTransferPulseMarkEE3$_0FvvEE18destroy_deallocateEv
+- __ZNSt3__110__function6__funcIZN16GnssDeviceCommon30timeTransferPulseMarkHalHelperEN7GnssHal21TimeTransferPulseMarkEE3$_0FvvEE7destroyEv
+- __ZNSt3__110__function6__funcIZN16GnssDeviceCommon30timeTransferPulseMarkHalHelperEN7GnssHal21TimeTransferPulseMarkEE3$_0FvvEED0Ev
+- __ZNSt3__110__function6__funcIZN16GnssDeviceCommon30timeTransferPulseMarkHalHelperEN7GnssHal21TimeTransferPulseMarkEE3$_0FvvEED1Ev
+- __ZNSt3__110__function6__funcIZN16GnssDeviceCommon30timeTransferPulseMarkHalHelperEN7GnssHal21TimeTransferPulseMarkEE3$_0FvvEEclEv
+- __ZNSt3__110__function6__funcIZZN16GnssDeviceCommon26setTimeTransferPulseHelperENS_8functionIFvN4gnss6ResultEEEEENK3$_0clES5_NS4_16TimeTransferDataEEUlvE_FvvEE18destroy_deallocateEv
+- __ZNSt3__110__function6__funcIZZN16GnssDeviceCommon26setTimeTransferPulseHelperENS_8functionIFvN4gnss6ResultEEEEENK3$_0clES5_NS4_16TimeTransferDataEEUlvE_FvvEE7destroyEv
+- __ZNSt3__110__function6__funcIZZN16GnssDeviceCommon26setTimeTransferPulseHelperENS_8functionIFvN4gnss6ResultEEEEENK3$_0clES5_NS4_16TimeTransferDataEEUlvE_FvvEED0Ev
+- __ZNSt3__110__function6__funcIZZN16GnssDeviceCommon26setTimeTransferPulseHelperENS_8functionIFvN4gnss6ResultEEEEENK3$_0clES5_NS4_16TimeTransferDataEEUlvE_FvvEED1Ev
+- __ZNSt3__110__function6__funcIZZN16GnssDeviceCommon26setTimeTransferPulseHelperENS_8functionIFvN4gnss6ResultEEEEENK3$_0clES5_NS4_16TimeTransferDataEEUlvE_FvvEEclEv
+- __ZTINSt3__110__function6__funcIZN16GnssDeviceCommon30timeTransferPulseMarkHalHelperEN7GnssHal21TimeTransferPulseMarkEE3$_0FvvEEE
+- __ZTINSt3__110__function6__funcIZZN16GnssDeviceCommon26setTimeTransferPulseHelperENS_8functionIFvN4gnss6ResultEEEEENK3$_0clES5_NS4_16TimeTransferDataEEUlvE_FvvEEE
+- __ZTIZN16GnssDeviceCommon30timeTransferPulseMarkHalHelperEN7GnssHal21TimeTransferPulseMarkEE3$_0
+- __ZTIZZN16GnssDeviceCommon26setTimeTransferPulseHelperENSt3__18functionIFvN4gnss6ResultEEEEENK3$_0clES3_NS2_16TimeTransferDataEEUlvE_
+- __ZTSNSt3__110__function6__funcIZN16GnssDeviceCommon30timeTransferPulseMarkHalHelperEN7GnssHal21TimeTransferPulseMarkEE3$_0FvvEEE
+- __ZTSNSt3__110__function6__funcIZZN16GnssDeviceCommon26setTimeTransferPulseHelperENS_8functionIFvN4gnss6ResultEEEEENK3$_0clES5_NS4_16TimeTransferDataEEUlvE_FvvEEE
+- __ZTSZN16GnssDeviceCommon30timeTransferPulseMarkHalHelperEN7GnssHal21TimeTransferPulseMarkEE3$_0
+- __ZTSZZN16GnssDeviceCommon26setTimeTransferPulseHelperENSt3__18functionIFvN4gnss6ResultEEEEENK3$_0clES3_NS2_16TimeTransferDataEEUlvE_
+- __ZTVNSt3__110__function6__funcIZN16GnssDeviceCommon30timeTransferPulseMarkHalHelperEN7GnssHal21TimeTransferPulseMarkEE3$_0FvvEEE
+- __ZTVNSt3__110__function6__funcIZZN16GnssDeviceCommon26setTimeTransferPulseHelperENS_8functionIFvN4gnss6ResultEEEEENK3$_0clES5_NS4_16TimeTransferDataEEUlvE_FvvEEE
+CStrings:
++ "#version,CoreGPS-375.0.2,machContSec,%{public}.3f,BuildTime,{Dec 11 2026,18:36:30}"
++ "/^sdk/usr/local/include/google/protobuf/repeated_field.h"
++ "18:36:28"
++ "18:39:11"
++ "Dec 11 2026"
+- "#version,CoreGPS-369.0.1,machContSec,%{public}.3f,BuildTime,{Nov 17 2026,20:41:23}"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/google/protobuf/repeated_field.h"
+- "20:41:21"
+- "20:43:51"
+- "Nov 17 2026"
+```

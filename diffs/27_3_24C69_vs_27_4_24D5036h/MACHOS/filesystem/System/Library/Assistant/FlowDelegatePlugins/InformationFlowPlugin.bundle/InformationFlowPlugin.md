@@ -1,0 +1,215 @@
+## InformationFlowPlugin
+
+> `/System/Library/Assistant/FlowDelegatePlugins/InformationFlowPlugin.bundle/InformationFlowPlugin`
+
+### Sections with Same Size but Changed Content
+
+- `__TEXT.__objc_methlist`
+- `__TEXT.__const`
+- `__TEXT.__swift5_typeref`
+- `__TEXT.__constg_swiftt`
+- `__TEXT.__swift5_proto`
+- `__TEXT.__swift_as_entry`
+- `__TEXT.__swift_as_ret`
+- `__TEXT.__swift_as_cont`
+- `__TEXT.__eh_frame`
+- `__DATA_CONST.__const`
+- `__DATA_CONST.__auth_ptr`
+- `__DATA.__objc_const`
+- `__DATA.__objc_selrefs`
+- `__DATA.__objc_data`
+- `__DATA.__data`
+
+```diff
+
+-3610.11.1.11.1
++3615.1.2.0.0
+   __TEXT.__text: 0xbddb0
+   __TEXT.__auth_stubs: 0x5080
+   __TEXT.__objc_stubs: 0x24a0
+   __TEXT.__objc_methlist: 0x26c
+   __TEXT.__const: 0x50ec
+-  __TEXT.__cstring: 0x378d
++  __TEXT.__cstring: 0x37ed
+   __TEXT.__swift5_typeref: 0x18ee
+   __TEXT.__oslogstring: 0x5e83
+   __TEXT.__swift5_reflstr: 0x15f8
+Symbols:
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/DerivedSources/
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/AppIntentConstants.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/BiomeDonator.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/CarPlaySuggestionsIntentDonator.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/CommandFactory.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/CommandThrottle.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/CommonCATs.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/ContinuationResultSetFlowProvider.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/DetailedResultFlowFactory.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/DetailedResultProvider.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/DirectInvocation+Extensions.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/DisableConfirmRequestsConfirmationStrategy.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/ErrorFlow.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/ExcludedAppTargets.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/ExperienceSelector.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/FeatureFlag.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/FlowConstants.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/FlowEntryPoint.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/FlowTrampolining.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/GenericResultSetParamBuilder.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/IdentifiedUserExtension.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/InformationFlowPlugin.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/InformationFlowPlugin.swiftmodule
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/InformationFlowPlugin_vers.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/InformationLog.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/InformationRootFlow.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/InformationRoutingFlow.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/InformationViewFactory.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/InputHelpers.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/KnowledgeFallbackConfirmationStrategy.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/KnowledgeFallbackHelper.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/NavigateToShimFlow.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/OverrideGuardFlowStrategy.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/Parse+NLv4.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/ParsecAlias.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/PatternExecutor.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/PatternFlowProviding+Helper.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/PatternHelper.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/PegasusACEConverters.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/PegasusComponentsParser.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/PegasusFlowEventLogger.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/PegasusPatternFlow.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/PommesFallbackFlow.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/PushOffQueryFlow.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/RFSimpleYesNoPromptFlowStrategy.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/ReadingFlowNL.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/RegionUnavailabilityOutputGenerator.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/RenderComponentFlowFactory.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/RenderPegasusFlow.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/ResponseFlowFactory.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/ResultParamBuilder.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/ResultSetFlowFactory.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/RunPommesRequestFlow.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/SAUIVisualResponseShowNextSnippet+Extensions.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/SearchFlow.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/ShimOverrideFlow.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/SiriInformationDataModels.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/SiriSuggestionProvider.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/SportsIntentDonator.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/SportsParseUtils.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/SportsPersonalizationEntryPoint.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/SportsPersonalizationMetrics.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/SportsPersonalizationSelection.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/SportsProperty+LocalSportSearchIntent.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/String+Base64.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/SuggestionsEntryPoint+Default.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/SuggestionsEntryPoint.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/SuggestionsIntentDonator.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/TapEngagementHandlingFlow.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/VideoSnippetUtils.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/OmniSearch_SiriInformationPlugin/install/TempContent/Objects/OmniSearch.build/InformationFlowPlugin.build/Objects-normal/arm64e/WebSearchPunchoutFlow.o
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/OmniSearch_SiriInformationPlugin/SiriInformation/InformationFlowPlugin/
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/OmniSearch_SiriInformationPlugin/SiriInformation/InformationFlowPlugin/Flows/
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/OmniSearch_SiriInformationPlugin/SiriInformation/InformationFlowPlugin/Flows/Patterns/
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/OmniSearch_SiriInformationPlugin/SiriInformation/InformationFlowPlugin/Flows/Patterns/Response/
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/OmniSearch_SiriInformationPlugin/SiriInformation/InformationFlowPlugin/Flows/Patterns/Response/DetailedResult/
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/OmniSearch_SiriInformationPlugin/SiriInformation/InformationFlowPlugin/Flows/Patterns/Response/ResultSet/
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/OmniSearch_SiriInformationPlugin/SiriInformation/InformationFlowPlugin/Personalization/
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/OmniSearch_SiriInformationPlugin/SiriInformation/InformationFlowPlugin/Personalization/Sports/
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/OmniSearch_SiriInformationPlugin/SiriInformation/InformationFlowPlugin/Personalization/Suggestions/
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/OmniSearch_SiriInformationPlugin/SiriInformation/InformationFlowPlugin/Rendering/
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/OmniSearch_SiriInformationPlugin/SiriInformation/InformationFlowPlugin/Utils/
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/OmniSearch_SiriInformationPlugin/SiriInformation/SiriInformationSearch/Experience/ExperiencesResolver/SportsPersonalization/
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/OmniSearch_SiriInformationPlugin/SiriInformation/SiriInformationUIPlugin/
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/OmniSearch_SiriInformationPlugin/SiriInformation/SiriInformationUIPlugin/Utils/
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/DerivedSources/
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/AppIntentConstants.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/BiomeDonator.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/CarPlaySuggestionsIntentDonator.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/CommandFactory.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/CommandThrottle.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/CommonCATs.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/ContinuationResultSetFlowProvider.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/DetailedResultFlowFactory.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/DetailedResultProvider.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/DirectInvocation+Extensions.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/DisableConfirmRequestsConfirmationStrategy.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/ErrorFlow.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/ExcludedAppTargets.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/ExperienceSelector.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/FeatureFlag.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/FlowConstants.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/FlowEntryPoint.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/FlowTrampolining.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/GenericResultSetParamBuilder.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/IdentifiedUserExtension.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/InformationFlowPlugin.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/InformationFlowPlugin.swiftmodule
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/InformationFlowPlugin_vers.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/InformationLog.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/InformationRootFlow.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/InformationRoutingFlow.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/InformationViewFactory.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/InputHelpers.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/KnowledgeFallbackConfirmationStrategy.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/KnowledgeFallbackHelper.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/NavigateToShimFlow.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/OverrideGuardFlowStrategy.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/Parse+NLv4.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/ParsecAlias.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/PatternExecutor.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/PatternFlowProviding+Helper.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/PatternHelper.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/PegasusACEConverters.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/PegasusComponentsParser.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/PegasusFlowEventLogger.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/PegasusPatternFlow.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/PommesFallbackFlow.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/PushOffQueryFlow.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/RFSimpleYesNoPromptFlowStrategy.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/ReadingFlowNL.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/RegionUnavailabilityOutputGenerator.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/RenderComponentFlowFactory.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/RenderPegasusFlow.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/ResponseFlowFactory.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/ResultParamBuilder.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/ResultSetFlowFactory.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/RunPommesRequestFlow.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/SAUIVisualResponseShowNextSnippet+Extensions.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/SearchFlow.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/ShimOverrideFlow.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/SiriInformationDataModels.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/SiriSuggestionProvider.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/SportsIntentDonator.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/SportsParseUtils.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/SportsPersonalizationEntryPoint.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/SportsPersonalizationMetrics.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/SportsPersonalizationSelection.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/SportsProperty+LocalSportSearchIntent.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/String+Base64.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/SuggestionsEntryPoint+Default.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/SuggestionsEntryPoint.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/SuggestionsIntentDonator.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/TapEngagementHandlingFlow.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/VideoSnippetUtils.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/InformationFlowPlugin.build/Objects-normal/arm64e/WebSearchPunchoutFlow.o
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/SiriInformationPlugin/InformationFlowPlugin/
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/SiriInformationPlugin/InformationFlowPlugin/Flows/
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/SiriInformationPlugin/InformationFlowPlugin/Flows/Patterns/
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/SiriInformationPlugin/InformationFlowPlugin/Flows/Patterns/Response/
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/SiriInformationPlugin/InformationFlowPlugin/Flows/Patterns/Response/DetailedResult/
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/SiriInformationPlugin/InformationFlowPlugin/Flows/Patterns/Response/ResultSet/
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/SiriInformationPlugin/InformationFlowPlugin/Personalization/
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/SiriInformationPlugin/InformationFlowPlugin/Personalization/Sports/
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/SiriInformationPlugin/InformationFlowPlugin/Personalization/Suggestions/
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/SiriInformationPlugin/InformationFlowPlugin/Rendering/
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/SiriInformationPlugin/InformationFlowPlugin/Utils/
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/SiriInformationPlugin/SiriInformationSearch/Experience/ExperiencesResolver/SportsPersonalization/
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/SiriInformationPlugin/SiriInformationUIPlugin/
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/SiriInformationPlugin/SiriInformationUIPlugin/Utils/
+CStrings:
++ "/Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/OmniSearch_SiriInformationPlugin/SiriInformation/InformationFlowPlugin/Flows/Patterns/Response/ResultSet/ContinuationResultSetFlowProvider.swift"
++ "/Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/OmniSearch_SiriInformationPlugin/SiriInformation/InformationFlowPlugin/Rendering/InformationViewFactory.swift"
++ "/Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/OmniSearch_SiriInformationPlugin/SiriInformation/InformationFlowPlugin/Utils/PatternHelper.swift"
+- "/Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/SiriInformationPlugin/InformationFlowPlugin/Flows/Patterns/Response/ResultSet/ContinuationResultSetFlowProvider.swift"
+- "/Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/SiriInformationPlugin/InformationFlowPlugin/Rendering/InformationViewFactory.swift"
+- "/Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/SiriInformationPlugin/InformationFlowPlugin/Utils/PatternHelper.swift"
+```

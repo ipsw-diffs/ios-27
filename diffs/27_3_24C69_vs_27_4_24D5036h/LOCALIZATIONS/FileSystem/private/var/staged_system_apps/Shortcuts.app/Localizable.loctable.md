@@ -1,0 +1,55 @@
+## Shortcuts
+
+> `FileSystem/private/var/staged_system_apps/Shortcuts.app/Localizable.loctable`
+
+```diff
+
+ en.%ld Selected (Pluralization).format_key.NSStringFormatValueTypeKey = "d"
+ en.%ld Selected (Pluralization).format_key.one = "%ld Selected"
+ en.%ld Selected (Pluralization).format_key.other = "%ld Selected"
+-en.Actions (Header) = "Actions"
+ en.Add new folder = "Add new folder"
+ en.All Shortcuts = "All Shortcuts"
+ en.Ask For Input = "Ask For Input"
+ en.Automation = "Automation"
+ en.Automations = "Automations"
+-en.Automations are now built directly into your shortcuts, including the ones you share. To create an automation, tap the Add button. = "Automations are now built directly into your shortcuts, including the ones you share. To create an automation, tap the Add button."
+-en.Broad World Knowledge = "Broad World Knowledge"
+ en.Choose From Menu = "Choose From Menu"
+ en.Close Shortcut = "Close Shortcut"
+ en.Comment = "Comment"
+-en.Continue = "Continue"
+ en.Control Flow = "Control Flow"
+ en.Create shortcut in… = "Create shortcut in…"
+-en.Describe a Shortcut = "Describe a Shortcut"
+-en.Describe what you want to do and Shortcuts will assemble all the actions for you. All of your shortcuts are summarized automatically using Apple Intelligence. = "Describe what you want to do and Shortcuts will assemble all the actions for you. All of your shortcuts are summarized automatically using Apple Intelligence."
+ en.Deselect All = "Deselect All"
+ en.Duplicate = "Duplicate"
+ en.Edit = "Edit"
+
+ en.Gallery = "Gallery"
+ en.Grid = "Grid"
+ en.If = "If"
+-en.Last Modified (Header) = "Last Modified"
+ en.Library = "Library"
+ en.List = "List"
+ en.More = "More"
+-en.Name (Header) = "Name"
+ en.New Automation = "New Automation"
+ en.New Folder = "New Folder"
+ en.New Shortcut = "New Shortcut"
+
+ en.Show Previous Tab = "Show Previous Tab"
+ en.Show Window = "Show Window"
+ en.Stop Shortcut = "Stop Shortcut"
+-en.The Use Model action can now get up-to-date information on anything in your shortcut using the web. = "The Use Model action can now get up-to-date information on anything in your shortcut using the web."
+-en.Unified Automations = "Unified Automations"
+ en.Update to the latest version of iOS to sync shortcuts from other devices to this device. = "Update to the latest version of iOS to sync shortcuts from other devices to this device."
+ en.Update to the latest version of iPadOS to sync shortcuts from other devices to this device. = "Update to the latest version of iPadOS to sync shortcuts from other devices to this device."
+ en.Update to the latest version of visionOS to sync shortcuts from other devices to this device. = "Update to the latest version of visionOS to sync shortcuts from other devices to this device."
+ en.Update your device to the latest software version to sync shortcuts from other devices to this device. = "Update your device to the latest software version to sync shortcuts from other devices to this device."
+ en.Use Siri to Run a Shortcut = "Use Siri to Run a Shortcut"
+-en.What’s New in Shortcuts = "What’s New in Shortcuts"
+ en.iCloud Sync Unavailable = "iCloud Sync Unavailable"
+
+```

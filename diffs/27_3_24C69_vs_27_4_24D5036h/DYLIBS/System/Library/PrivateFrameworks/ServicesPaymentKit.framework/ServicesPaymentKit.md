@@ -1,0 +1,180 @@
+## ServicesPaymentKit
+
+> `/System/Library/PrivateFrameworks/ServicesPaymentKit.framework/ServicesPaymentKit`
+
+```diff
+
+-1.2.17.2.1
+-  __TEXT.__text: 0x364d0
+-  __TEXT.__objc_methlist: 0xc34
++1.3.2.0.0
++  __TEXT.__text: 0x36f8c
++  __TEXT.__objc_methlist: 0xc94
+   __TEXT.__const: 0x1548
+-  __TEXT.__cstring: 0xaef
+-  __TEXT.__gcc_except_tab: 0xb0
++  __TEXT.__cstring: 0xb1f
++  __TEXT.__gcc_except_tab: 0xc8
+   __TEXT.__oslogstring: 0x1487
+   __TEXT.__swift5_typeref: 0xa72
+-  __TEXT.__swift5_fieldmd: 0x8bc
+-  __TEXT.__constg_swiftt: 0x102c
++  __TEXT.__swift5_fieldmd: 0x8d4
++  __TEXT.__constg_swiftt: 0x108c
+   __TEXT.__swift5_builtin: 0x28
+-  __TEXT.__swift5_reflstr: 0xc7e
++  __TEXT.__swift5_reflstr: 0xcae
+   __TEXT.__swift5_types: 0x70
+   __TEXT.__swift5_mpenum: 0x8
+   __TEXT.__swift5_proto: 0x64
+
+   __TEXT.__swift_as_cont: 0xb4
+   __TEXT.__swift5_protos: 0x4
+   __TEXT.__swift5_assocty: 0x18
+-  __TEXT.__unwind_info: 0x1140
++  __TEXT.__unwind_info: 0x1188
+   __TEXT.__eh_frame: 0x1b80
+   __TEXT.__objc_stubs: 0x0
+   __TEXT.__auth_stubs: 0x0
+   __TEXT.__objc_classname: 0x0
+   __TEXT.__objc_methname: 0x0
+   __TEXT.__objc_methtype: 0x0
+-  __DATA_CONST.__const: 0x4a0
++  __DATA_CONST.__const: 0x4e0
+   __DATA_CONST.__objc_classlist: 0xb0
+   __DATA_CONST.__objc_protolist: 0x60
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x5e0
++  __DATA_CONST.__objc_selrefs: 0x608
+   __DATA_CONST.__objc_protorefs: 0x38
+   __DATA_CONST.__objc_superrefs: 0x28
+-  __DATA_CONST.__got: 0x238
++  __DATA_CONST.__got: 0x240
+   __AUTH_CONST.__const: 0x20e0
+-  __AUTH_CONST.__objc_const: 0x2160
++  __AUTH_CONST.__objc_const: 0x2220
+   __AUTH_CONST.__auth_got: 0x848
+   __AUTH.__objc_data: 0x18d0
+   __AUTH.__data: 0x340
+-  __DATA.__objc_ivar: 0x6c
++  __DATA.__objc_ivar: 0x74
+   __DATA.__data: 0x600
+   __DATA.__bss: 0xc00
+-  __DATA.__common: 0x140
+-  __DATA_DIRTY.__objc_data: 0x708
++  __DATA.__common: 0x150
++  __DATA_DIRTY.__objc_data: 0x778
+   __DATA_DIRTY.__data: 0x470
+   __DATA_DIRTY.__common: 0xd8
+   - /System/Library/Frameworks/Foundation.framework/Foundation
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  Functions: 1702
+-  Symbols:   3239
+-  CStrings:  167
++  Functions: 1751
++  Symbols:   3303
++  CStrings:  168
+ 
+Symbols:
++ -[SPKPaymentSheet cancelsOnTapOutside]
++ -[SPKPaymentSheet locksToPortrait]
++ -[SPKPaymentSheet setCancelsOnTapOutside:]
++ -[SPKPaymentSheet setLocksToPortrait:]
++ _$s18ServicesPaymentKit0B14SheetXPCClientC17connectAndPresent11requestData010auditTokenJ015locksToPortrait19cancelsOnTapOutsideSb10Foundation0J0V_AKSgS2btYaKF
++ _$s18ServicesPaymentKit0B14SheetXPCClientC17connectAndPresent11requestData010auditTokenJ015locksToPortrait19cancelsOnTapOutsideSb10Foundation0J0V_AKSgS2btYaKFTQ0_
++ _$s18ServicesPaymentKit0B14SheetXPCClientC17connectAndPresent11requestData010auditTokenJ015locksToPortrait19cancelsOnTapOutsideSb10Foundation0J0V_AKSgS2btYaKFTY1_
++ _$s18ServicesPaymentKit0B14SheetXPCClientC17connectAndPresent11requestData010auditTokenJ015locksToPortrait19cancelsOnTapOutsideSb10Foundation0J0V_AKSgS2btYaKFTq
++ _$s18ServicesPaymentKit0B14SheetXPCClientC17connectAndPresent11requestData010auditTokenJ015locksToPortrait19cancelsOnTapOutsideSb10Foundation0J0V_AKSgS2btYaKFTu
++ _$s18ServicesPaymentKit0B14SheetXPCClientC17connectAndPresent11requestData010auditTokenJ015locksToPortrait19cancelsOnTapOutsideSb10Foundation0J0V_AKSgS2btYaKFyScCySbs5NeverOGXEfU_ySo8NSNumberC_s5Error_pSgtcfU_
++ _$s18ServicesPaymentKit0B14SheetXPCClientC17connectAndPresent11requestData010auditTokenJ015locksToPortrait19cancelsOnTapOutsideSb10Foundation0J0V_AKSgS2btYaKFyScCySbs5NeverOGXEfU_ySo8NSNumberC_s5Error_pSgtcfU_TA
++ _$s18ServicesPaymentKit0B5SheetC15locksToPortraitSbvM
++ _$s18ServicesPaymentKit0B5SheetC15locksToPortraitSbvM.resume
++ _$s18ServicesPaymentKit0B5SheetC15locksToPortraitSbvMTj
++ _$s18ServicesPaymentKit0B5SheetC15locksToPortraitSbvMTq
++ _$s18ServicesPaymentKit0B5SheetC15locksToPortraitSbvg
++ _$s18ServicesPaymentKit0B5SheetC15locksToPortraitSbvgTj
++ _$s18ServicesPaymentKit0B5SheetC15locksToPortraitSbvgTq
++ _$s18ServicesPaymentKit0B5SheetC15locksToPortraitSbvpMV
++ _$s18ServicesPaymentKit0B5SheetC15locksToPortraitSbvpWvd
++ _$s18ServicesPaymentKit0B5SheetC15locksToPortraitSbvs
++ _$s18ServicesPaymentKit0B5SheetC15locksToPortraitSbvsTj
++ _$s18ServicesPaymentKit0B5SheetC15locksToPortraitSbvsTq
++ _$s18ServicesPaymentKit0B5SheetC19cancelsOnTapOutsideSbvM
++ _$s18ServicesPaymentKit0B5SheetC19cancelsOnTapOutsideSbvM.resume
++ _$s18ServicesPaymentKit0B5SheetC19cancelsOnTapOutsideSbvMTj
++ _$s18ServicesPaymentKit0B5SheetC19cancelsOnTapOutsideSbvMTq
++ _$s18ServicesPaymentKit0B5SheetC19cancelsOnTapOutsideSbvg
++ _$s18ServicesPaymentKit0B5SheetC19cancelsOnTapOutsideSbvgTj
++ _$s18ServicesPaymentKit0B5SheetC19cancelsOnTapOutsideSbvgTq
++ _$s18ServicesPaymentKit0B5SheetC19cancelsOnTapOutsideSbvpMV
++ _$s18ServicesPaymentKit0B5SheetC19cancelsOnTapOutsideSbvpWvd
++ _$s18ServicesPaymentKit0B5SheetC19cancelsOnTapOutsideSbvs
++ _$s18ServicesPaymentKit0B5SheetC19cancelsOnTapOutsideSbvsTj
++ _$s18ServicesPaymentKit0B5SheetC19cancelsOnTapOutsideSbvsTq
++ _$s18ServicesPaymentKit21SPKPaymentSheetBridgeC15locksToPortraitSbvM
++ _$s18ServicesPaymentKit21SPKPaymentSheetBridgeC15locksToPortraitSbvM.resume
++ _$s18ServicesPaymentKit21SPKPaymentSheetBridgeC15locksToPortraitSbvM.resume.0Tm
++ _$s18ServicesPaymentKit21SPKPaymentSheetBridgeC15locksToPortraitSbvMTj
++ _$s18ServicesPaymentKit21SPKPaymentSheetBridgeC15locksToPortraitSbvMTq
++ _$s18ServicesPaymentKit21SPKPaymentSheetBridgeC15locksToPortraitSbvg
++ _$s18ServicesPaymentKit21SPKPaymentSheetBridgeC15locksToPortraitSbvgTj
++ _$s18ServicesPaymentKit21SPKPaymentSheetBridgeC15locksToPortraitSbvgTo
++ _$s18ServicesPaymentKit21SPKPaymentSheetBridgeC15locksToPortraitSbvgTq
++ _$s18ServicesPaymentKit21SPKPaymentSheetBridgeC15locksToPortraitSbvpMV
++ _$s18ServicesPaymentKit21SPKPaymentSheetBridgeC15locksToPortraitSbvs
++ _$s18ServicesPaymentKit21SPKPaymentSheetBridgeC15locksToPortraitSbvsTj
++ _$s18ServicesPaymentKit21SPKPaymentSheetBridgeC15locksToPortraitSbvsTm
++ _$s18ServicesPaymentKit21SPKPaymentSheetBridgeC15locksToPortraitSbvsTo
++ _$s18ServicesPaymentKit21SPKPaymentSheetBridgeC15locksToPortraitSbvsToTm
++ _$s18ServicesPaymentKit21SPKPaymentSheetBridgeC15locksToPortraitSbvsTq
++ _$s18ServicesPaymentKit21SPKPaymentSheetBridgeC19cancelsOnTapOutsideSbvM
++ _$s18ServicesPaymentKit21SPKPaymentSheetBridgeC19cancelsOnTapOutsideSbvM.resume
++ _$s18ServicesPaymentKit21SPKPaymentSheetBridgeC19cancelsOnTapOutsideSbvMTj
++ _$s18ServicesPaymentKit21SPKPaymentSheetBridgeC19cancelsOnTapOutsideSbvMTq
++ _$s18ServicesPaymentKit21SPKPaymentSheetBridgeC19cancelsOnTapOutsideSbvg
++ _$s18ServicesPaymentKit21SPKPaymentSheetBridgeC19cancelsOnTapOutsideSbvgTj
++ _$s18ServicesPaymentKit21SPKPaymentSheetBridgeC19cancelsOnTapOutsideSbvgTo
++ _$s18ServicesPaymentKit21SPKPaymentSheetBridgeC19cancelsOnTapOutsideSbvgTq
++ _$s18ServicesPaymentKit21SPKPaymentSheetBridgeC19cancelsOnTapOutsideSbvpMV
++ _$s18ServicesPaymentKit21SPKPaymentSheetBridgeC19cancelsOnTapOutsideSbvs
++ _$s18ServicesPaymentKit21SPKPaymentSheetBridgeC19cancelsOnTapOutsideSbvsTj
++ _$s18ServicesPaymentKit21SPKPaymentSheetBridgeC19cancelsOnTapOutsideSbvsTo
++ _$s18ServicesPaymentKit21SPKPaymentSheetBridgeC19cancelsOnTapOutsideSbvsTq
++ _$s18ServicesPaymentKit21SPKPaymentSheetBridgeC7dismiss10completionyys5Error_pSgcSg_tFyyYacfU_TA.68TQ0_
++ _$s18ServicesPaymentKit21SPKPaymentSheetBridgeC7dismiss10completionyys5Error_pSgcSg_tFyyYacfU_TA.68Tu
++ _$s18ServicesPaymentKit21SPKPaymentSheetBridgeC7present10completionyySbc_tFyyYacfU_TA.79TQ0_
++ _$s18ServicesPaymentKit21SPKPaymentSheetBridgeC7present10completionyySbc_tFyyYacfU_TA.79Tu
++ _$sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tg5TA.20TQ0_
++ _$sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tg5TA.20Tu
++ _OBJC_CLASS_$_NSNumber
++ _OBJC_IVAR_$_SPKPaymentSheet._cancelsOnTapOutside
++ _OBJC_IVAR_$_SPKPaymentSheet._locksToPortrait
++ ___swift_closure_destructor.14Tm
++ _keypath_get.10Tm
++ _keypath_get.16Tm
++ _keypath_get.28Tm
++ _keypath_set.17Tm
++ _keypath_set.29Tm
+- _$s18ServicesPaymentKit0B14SheetXPCClientC17connectAndPresent11requestData010auditTokenJ0Sb10Foundation0J0V_AISgtYaKF
+- _$s18ServicesPaymentKit0B14SheetXPCClientC17connectAndPresent11requestData010auditTokenJ0Sb10Foundation0J0V_AISgtYaKFTQ0_
+- _$s18ServicesPaymentKit0B14SheetXPCClientC17connectAndPresent11requestData010auditTokenJ0Sb10Foundation0J0V_AISgtYaKFTY1_
+- _$s18ServicesPaymentKit0B14SheetXPCClientC17connectAndPresent11requestData010auditTokenJ0Sb10Foundation0J0V_AISgtYaKFTq
+- _$s18ServicesPaymentKit0B14SheetXPCClientC17connectAndPresent11requestData010auditTokenJ0Sb10Foundation0J0V_AISgtYaKFTu
+- _$s18ServicesPaymentKit0B14SheetXPCClientC17connectAndPresent11requestData010auditTokenJ0Sb10Foundation0J0V_AISgtYaKFyScCySbs5NeverOGXEfU_ySo8NSNumberC_s5Error_pSgtcfU_
+- _$s18ServicesPaymentKit0B14SheetXPCClientC17connectAndPresent11requestData010auditTokenJ0Sb10Foundation0J0V_AISgtYaKFyScCySbs5NeverOGXEfU_ySo8NSNumberC_s5Error_pSgtcfU_TA
+- _$s18ServicesPaymentKit21SPKPaymentSheetBridgeC7dismiss10completionyys5Error_pSgcSg_tFyyYacfU_TA.63TQ0_
+- _$s18ServicesPaymentKit21SPKPaymentSheetBridgeC7dismiss10completionyys5Error_pSgcSg_tFyyYacfU_TA.63Tu
+- _$s18ServicesPaymentKit21SPKPaymentSheetBridgeC7present10completionyySbc_tFyyYacfU_TA.74TQ0_
+- _$s18ServicesPaymentKit21SPKPaymentSheetBridgeC7present10completionyySbc_tFyyYacfU_TA.74Tu
+- _$sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tg5TA.19TQ0_
+- _$sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tg5TA.19Tu
+- ___swift_closure_destructor.13Tm
+- _keypath_get.9Tm
+CStrings:
++ "#"
++ "connectAndPresent(requestData:auditTokenData:locksToPortrait:cancelsOnTapOutside:)"
+- "connectAndPresent(requestData:auditTokenData:)"
+```

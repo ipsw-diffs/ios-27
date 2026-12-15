@@ -1,0 +1,14 @@
+## UserFontManager
+
+> Group: ⬆️ Updated
+
+```diff
+
+ 		F_GETPATH
+ 		F_GETPROTECTIONCLASS
+ 		F_SINGLE_WRITER
++		F_OFD_SETLKWTIMEOUT
+ 		F_ADDFILESIGS_RETURN
+ 		F_CHECK_LV)
+ )
+```
