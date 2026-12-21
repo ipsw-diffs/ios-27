@@ -1,0 +1,121 @@
+{
+  "catalog_commit": "eff1baf9d605b50b9135388f52448fb5d9feed19",
+  "discovery": {
+    "anchor": {
+      "appledb_path": "osFiles/iOS/24x - 27.x/24A5408d.json",
+      "beta": true,
+      "build": "24A5408d",
+      "metadata_source": "appledb",
+      "rc": false,
+      "released": "2026-08-10T00:00:00Z",
+      "source": {
+        "input": "iPhone18,1_27.0_24A5408d_Restore.ipsw",
+        "kind": "ipsw",
+        "sha256": "34a238cebe71791083f7151933ff043a5ed56980e2fecec64febcf9864850e8e",
+        "size": 12704374412,
+        "url": "https://updates.cdn-apple.com/2026SpringSeed/fullrestores/140-85735/A95D0B29-F571-491F-BCA5-1E07AA7984B8/iPhone18,1_27.0_24A5408d_Restore.ipsw"
+      },
+      "version": "27.0 beta 5"
+    },
+    "appledb": {
+      "commit": "05f8cf79e9c603529a8f4eeb5d718f4c46e7d486",
+      "repository": "https://github.com/littlebyteorg/appledb"
+    },
+    "appledb_platform": "iOS",
+    "device": "iPhone18,1",
+    "edges": [
+      {
+        "from": {
+          "appledb_path": "osFiles/iOS/24x - 27.x/24C69.json",
+          "beta": false,
+          "build": "24C69",
+          "metadata_source": "appledb",
+          "rc": false,
+          "released": "2026-12-14T00:00:00Z",
+          "source": {
+            "input": "iPhone18,1_27.3_24C69_Restore.ipsw",
+            "kind": "ipsw",
+            "sha256": "f9d203537768fb200690a240ae427aaae8836f3379d89850c2131f17bf6956ef",
+            "size": 13397033714,
+            "url": "https://updates.cdn-apple.com/2026FallFCS/fb00106d-b483-4b52-94be-7716af3d1830/iPhone18,1_27.3_24C69_Restore.ipsw"
+          },
+          "version": "27.3"
+        },
+        "kind": "ipsw",
+        "to": {
+          "appledb_path": "osFiles/iOS/24x - 27.x/24C101.json",
+          "beta": false,
+          "build": "24C101",
+          "metadata_source": "appledb",
+          "rc": false,
+          "released": "2026-12-21T00:00:00Z",
+          "source": {
+            "input": "iPhone18,1_27.3.1_24C101_Restore.ipsw",
+            "kind": "ipsw",
+            "sha256": "40e9bbf081d71cdd6ddf839c9f2d66373963b5f04928d81691b0cd5bb1454278",
+            "size": 13387230143,
+            "url": "https://updates.cdn-apple.com/2026FallFCS/e4b880bf-ecef-4862-8575-d5845b979bdd/iPhone18,1_27.3.1_24C101_Restore.ipsw"
+          },
+          "version": "27.3.1"
+        }
+      }
+    ],
+    "latest": {
+      "appledb_path": "osFiles/iOS/24x - 27.x/24C101.json",
+      "beta": false,
+      "build": "24C101",
+      "metadata_source": "appledb",
+      "rc": false,
+      "released": "2026-12-21T00:00:00Z",
+      "source": {
+        "input": "iPhone18,1_27.3.1_24C101_Restore.ipsw",
+        "kind": "ipsw",
+        "sha256": "40e9bbf081d71cdd6ddf839c9f2d66373963b5f04928d81691b0cd5bb1454278",
+        "size": 13387230143,
+        "url": "https://updates.cdn-apple.com/2026FallFCS/e4b880bf-ecef-4862-8575-d5845b979bdd/iPhone18,1_27.3.1_24C101_Restore.ipsw"
+      },
+      "version": "27.3.1"
+    },
+    "major_version": 27,
+    "pallas": {
+      "deferred": [],
+      "queried": false,
+      "used": []
+    },
+    "platform": "iOS",
+    "schema_version": 2,
+    "source_inventory": {
+      "observed": 26,
+      "selected": 3
+    },
+    "status": "candidate",
+    "track_id": "ios-27"
+  },
+  "generator": {
+    "name": "ipsw",
+    "version": "Version: 3.1.763, BuildCommit: ab0a547e4efc722ec57eff055acf183dc29a1a9f"
+  },
+  "inputs": [
+    {
+      "role": "previous",
+      "sha256": "f9d203537768fb200690a240ae427aaae8836f3379d89850c2131f17bf6956ef",
+      "size": 13397033714,
+      "url": "https://updates.cdn-apple.com/2026FallFCS/fb00106d-b483-4b52-94be-7716af3d1830/iPhone18,1_27.3_24C69_Restore.ipsw"
+    },
+    {
+      "role": "next",
+      "sha256": "40e9bbf081d71cdd6ddf839c9f2d66373963b5f04928d81691b0cd5bb1454278",
+      "size": 13387230143,
+      "url": "https://updates.cdn-apple.com/2026FallFCS/e4b880bf-ecef-4862-8575-d5845b979bdd/iPhone18,1_27.3.1_24C101_Restore.ipsw"
+    }
+  ],
+  "schema_version": 1,
+  "signatures": {
+    "commit": "81178cfe6c8869612ef092f6471fce3e17d95b20",
+    "repository": "https://github.com/blacktop/symbolicator"
+  },
+  "source_commit": "7ddfba9e0d57e0666c5fe5f2dfa116a40a6ad919",
+  "source_tag": "payload/27_3_24C69_vs_27_3_1_24C101",
+  "workflow_commit": "0ea49c9a4ef6cd1309a2dc30c19d9a5201194834",
+  "workflow_run": "https://github.com/ipsw-diffs/ios-27/actions/runs/50881558576"
+}
